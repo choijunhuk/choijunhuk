@@ -19,26 +19,26 @@
   <text x="38" y="28" fill="#F3F8FA" font-family="Arial, sans-serif" font-size="15" font-weight="700">Top Languages</text>
   <text x="472" y="28" fill="#7F9AA8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" text-anchor="end">PUBLIC SOURCE BYTES</text>
   <path d="M22 42H473" stroke="#284B5D"/>
-  <rect x="22.00" y="58" width="138.71" height="10" fill="#36E4A2"/>
-  <rect x="160.71" y="58" width="107.94" height="10" fill="#F7DF1E"/>
-  <rect x="268.66" y="58" width="77.81" height="10" fill="#3178C6"/>
-  <rect x="346.46" y="58" width="62.85" height="10" fill="#36E4A2"/>
-  <rect x="409.32" y="58" width="47.54" height="10" fill="#E34F26"/>
-  <rect x="456.86" y="58" width="16.14" height="10" fill="#3776AB"/>
+  <rect x="22.00" y="58" width="137.99" height="10" fill="#36E4A2"/>
+  <rect x="159.99" y="58" width="109.27" height="10" fill="#F7DF1E"/>
+  <rect x="269.26" y="58" width="77.40" height="10" fill="#3178C6"/>
+  <rect x="346.67" y="58" width="62.53" height="10" fill="#36E4A2"/>
+  <rect x="409.19" y="58" width="47.75" height="10" fill="#E34F26"/>
+  <rect x="456.94" y="58" width="16.06" height="10" fill="#3776AB"/>
   <g transform="translate(22 96)">
     <circle cx="5" cy="-4" r="5" fill="#36E4A2"/>
     <text x="17" y="0" fill="#DCE8EE" font-family="Arial, sans-serif" font-size="12" font-weight="600">C#</text>
-    <text x="205" y="0" fill="#7F9AA8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" text-anchor="end">30.8%</text>
+    <text x="205" y="0" fill="#7F9AA8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" text-anchor="end">30.6%</text>
   </g>
   <g transform="translate(257 96)">
     <circle cx="5" cy="-4" r="5" fill="#F7DF1E"/>
     <text x="17" y="0" fill="#DCE8EE" font-family="Arial, sans-serif" font-size="12" font-weight="600">JavaScript</text>
-    <text x="205" y="0" fill="#7F9AA8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" text-anchor="end">23.9%</text>
+    <text x="205" y="0" fill="#7F9AA8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" text-anchor="end">24.2%</text>
   </g>
   <g transform="translate(22 124)">
     <circle cx="5" cy="-4" r="5" fill="#3178C6"/>
     <text x="17" y="0" fill="#DCE8EE" font-family="Arial, sans-serif" font-size="12" font-weight="600">TypeScript</text>
-    <text x="205" y="0" fill="#7F9AA8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" text-anchor="end">17.3%</text>
+    <text x="205" y="0" fill="#7F9AA8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" text-anchor="end">17.2%</text>
   </g>
   <g transform="translate(257 124)">
     <circle cx="5" cy="-4" r="5" fill="#36E4A2"/>
@@ -48,7 +48,7 @@
   <g transform="translate(22 152)">
     <circle cx="5" cy="-4" r="5" fill="#E34F26"/>
     <text x="17" y="0" fill="#DCE8EE" font-family="Arial, sans-serif" font-size="12" font-weight="600">HTML</text>
-    <text x="205" y="0" fill="#7F9AA8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" text-anchor="end">10.5%</text>
+    <text x="205" y="0" fill="#7F9AA8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" text-anchor="end">10.6%</text>
   </g>
   <g transform="translate(257 152)">
     <circle cx="5" cy="-4" r="5" fill="#3776AB"/>
