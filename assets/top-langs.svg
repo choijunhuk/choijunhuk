@@ -20,10 +20,10 @@
   <text x="472" y="28" fill="#7F9AA8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" text-anchor="end">PUBLIC SOURCE BYTES</text>
   <path d="M22 42H473" stroke="#284B5D"/>
   <rect x="22.00" y="58" width="137.70" height="10" fill="#36E4A2"/>
-  <rect x="159.70" y="58" width="109.96" height="10" fill="#F7DF1E"/>
-  <rect x="269.66" y="58" width="77.24" height="10" fill="#3178C6"/>
-  <rect x="346.90" y="58" width="62.40" height="10" fill="#36E4A2"/>
-  <rect x="409.30" y="58" width="47.67" height="10" fill="#E34F26"/>
+  <rect x="159.70" y="58" width="109.95" height="10" fill="#F7DF1E"/>
+  <rect x="269.65" y="58" width="77.24" height="10" fill="#3178C6"/>
+  <rect x="346.89" y="58" width="62.39" height="10" fill="#36E4A2"/>
+  <rect x="409.29" y="58" width="47.68" height="10" fill="#E34F26"/>
   <rect x="456.97" y="58" width="16.03" height="10" fill="#3776AB"/>
   <g transform="translate(22 96)">
     <circle cx="5" cy="-4" r="5" fill="#36E4A2"/>
