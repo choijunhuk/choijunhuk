@@ -5,19 +5,19 @@
   <text x="50" y="78" fill="#FFFFFF" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Arial, sans-serif" font-size="24" font-weight="800">많이 쓰는 언어</text>
   <text x="550" y="78" fill="#CFCBE6" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Arial, sans-serif" font-size="16" text-anchor="end">공개 저장소 기준</text>
   <g clip-path="url(#bar)">
-    <rect x="50.00" y="104" width="152.31" height="20" fill="#7DFFB3"/>
-    <rect x="202.31" y="104" width="121.63" height="20" fill="#F7DF1E"/>
-    <rect x="323.94" y="104" width="86.58" height="20" fill="#3178C6"/>
-    <rect x="410.51" y="104" width="69.02" height="20" fill="#7DFFB3"/>
-    <rect x="479.53" y="104" width="52.74" height="20" fill="#E34F26"/>
-    <rect x="532.27" y="104" width="17.73" height="20" fill="#3776AB"/>
+    <rect x="50.00" y="104" width="152.11" height="20" fill="#7DFFB3"/>
+    <rect x="202.11" y="104" width="122.07" height="20" fill="#F7DF1E"/>
+    <rect x="324.18" y="104" width="86.47" height="20" fill="#3178C6"/>
+    <rect x="410.65" y="104" width="68.93" height="20" fill="#7DFFB3"/>
+    <rect x="479.57" y="104" width="52.68" height="20" fill="#E34F26"/>
+    <rect x="532.25" y="104" width="17.75" height="20" fill="#3776AB"/>
   </g>
   <circle cx="57" cy="166" r="7" fill="#7DFFB3"/>
   <text x="74" y="172" fill="#FFFFFF" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Arial, sans-serif" font-size="18" font-weight="600">C#</text>
-  <text x="280" y="172" fill="#CFCBE6" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Arial, sans-serif" font-size="16" text-anchor="end">30.5%</text>
+  <text x="280" y="172" fill="#CFCBE6" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Arial, sans-serif" font-size="16" text-anchor="end">30.4%</text>
   <circle cx="327" cy="166" r="7" fill="#F7DF1E"/>
   <text x="344" y="172" fill="#FFFFFF" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Arial, sans-serif" font-size="18" font-weight="600">JavaScript</text>
-  <text x="550" y="172" fill="#CFCBE6" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Arial, sans-serif" font-size="16" text-anchor="end">24.3%</text>
+  <text x="550" y="172" fill="#CFCBE6" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Arial, sans-serif" font-size="16" text-anchor="end">24.4%</text>
   <circle cx="57" cy="206" r="7" fill="#3178C6"/>
   <text x="74" y="212" fill="#FFFFFF" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Arial, sans-serif" font-size="18" font-weight="600">TypeScript</text>
   <text x="280" y="212" fill="#CFCBE6" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Arial, sans-serif" font-size="16" text-anchor="end">17.3%</text>
