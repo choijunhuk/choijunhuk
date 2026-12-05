@@ -1,0 +1,41 @@
+name: Generate contribution snake
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/snake.yml"
+  schedule:
+    - cron: "47 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Draw the snake from the contribution graph
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg?palette=github-light&color_snake=#5B3CF5&color_dots=#EBEDF0,#D8D0FF,#AC9BFF,#7B61FF,#5B3CF5
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#FFC53D&color_dots=#161B22,#2C2945,#4532B8,#7B61FF,#D8D0FF
+
+      - name: Publish to the output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: false
+          commit_message: "Redraw contribution snake"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

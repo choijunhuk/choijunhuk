@@ -1,203 +1,81 @@
-<div align="center">
+<p align="center">
+<img src="./assets/tiles/hero-name.svg" width="66.66%" alt="안녕하세요, 저는 최준혁입니다. 떠오른 아이디어를 끝까지 만들어서 누구나 바로 써 볼 수 있게 내놓는 걸 좋아해요."><a href="https://coms.kw.ac.kr"><img src="./assets/tiles/hero-coms.svg" width="33.33%" alt="2026년 2학기 광운대학교 중앙 컴퓨터 학술동아리 COM's 회장"></a><br>
+<img src="./assets/tiles/hero-school.svg" width="33.33%" alt="광운대학교 컴퓨터공학과 26학번"><a href="#지금-바로-해-보기"><img src="./assets/tiles/hero-play.svg" width="66.66%" alt="설치 없이 바로 플레이할 수 있는 프로젝트가 아래에 있어요"></a>
+</p>
 
-<img src="./assets/profile-hero.svg" width="100%" alt="제품을 끝까지 만드는 개발자 최준혁" />
+### 지금 바로 해 보기
 
-<br />
+<p align="center">
+<a href="https://choijunhuk.github.io/last-login-play/"><img src="./assets/tiles/project-last-login.svg" width="66.66%" alt="마지막 로그인: 고인의 기기와 계정에 남은 기록을 조사하고 찾아낸 진실을 누구에게 건넬지 정하는 게임. 브라우저에서 플레이"></a><a href="https://choijunhuk.github.io/phonemote/"><img src="./assets/tiles/project-phonemote.svg" width="33.33%" alt="PhoneMote: 폰을 휘두르면 화면 속에서 테니스, 볼링, 활쏘기가 돼요. 브라우저에서 플레이"></a><br>
+<a href="https://choijunhuk.github.io/debug-till-dawn/"><img src="./assets/tiles/project-debug-till-dawn.svg" width="33.33%" alt="DEBUG TILL DAWN: 새벽까지 몰려드는 버그를 코드로 쓸어 담는 로그라이크. 브라우저에서 플레이"></a><a href="https://coms.kw.ac.kr"><img src="./assets/tiles/project-coms-website.svg" width="66.66%" alt="COM's 웹사이트: 회장으로 운영하는 광운대 중앙 컴퓨터 학술동아리의 공지, 회원, 행사 플랫폼"></a><br>
+<a href="https://choijunhuk.github.io/netlab/"><img src="./assets/tiles/project-netlab.svg" width="50%" alt="NetLab: PC와 라우터를 이어 놓고 패킷이 가는 길을 눈으로 따라가는 시뮬레이터. 브라우저에서 실행"></a><a href="https://github.com/choijunhuk/chip8-rs"><img src="./assets/tiles/project-chip8-rs.svg" width="50%" alt="chip8-rs: 에뮬레이터 라이브러리 없이 CPU부터 직접 만든 Rust CHIP-8 에뮬레이터"></a>
+</p>
 
-# 👋 안녕하세요, 최준혁입니다
+<p align="center"><sub>
+소스 코드는
+<a href="https://github.com/choijunhuk/last-login-play">마지막 로그인</a>,
+<a href="https://github.com/choijunhuk/phonemote">PhoneMote</a>,
+<a href="https://github.com/choijunhuk/debug-till-dawn">DEBUG TILL DAWN</a>,
+<a href="https://github.com/kw-coms/coms-website">COM's 웹사이트</a>,
+<a href="https://github.com/choijunhuk/netlab">NetLab</a>
+에서 볼 수 있어요.
+<br>
+더 해 볼 거리:
+<a href="https://choijunhuk.github.io/campus-romance/">캠퍼스 연애 시뮬레이터</a>,
+<a href="https://choijunhuk.github.io/magic-survival-lab/">Magic Survival Lab</a>,
+<a href="https://choijunhuk.github.io/indie-studio-idle/">Indie Studio Idle</a>
+</sub></p>
 
-### 광운대학교 컴퓨터공학과 26학번
+### 만들고 있는 것
 
-웹, 모바일, 백엔드와 개발 도구를 연결해<br />
-**발견한 문제를 실제로 쓸 수 있는 제품으로 만드는 과정**을 좋아합니다.
-
-<br />
-
-<a href="https://github.com/choijunhuk?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-07111F?style=for-the-badge&logo=github&logoColor=36E4A2" alt="GitHub 프로젝트" /></a>
-<a href="https://solved.ac/profile/megasonics"><img src="https://img.shields.io/badge/SOLVED.AC-37C8FF?style=for-the-badge&logo=semanticweb&logoColor=07111F" alt="Solved.ac 프로필" /></a>
-<a href="mailto:choijunhuk2007@gmail.com"><img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="이메일 보내기" /></a>
-<a href="https://www.instagram.com/jh__k77/"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-
-<br /><br />
-
-<a href="https://solved.ac/profile/megasonics">
-  <img src="https://mazassumnida.wtf/api/generate_badge?boj=megasonics" alt="megasonics Solved.ac 프로필" />
-</a>
-
-<br /><br />
-
----
-
-## 🛠️ Tech Stack
-
-<sub>제품을 만들면서 실제로 사용하고 있는 기술입니다.</sub>
-
-### Language
-
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-
-### Web · Mobile
-
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=07111F" alt="React" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-<img src="https://img.shields.io/badge/React%20Native-61DAFB?style=for-the-badge&logo=react&logoColor=07111F" alt="React Native" />
-<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
-<img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
-<img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift" />
-<img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-
-### Backend · Data · Infra
-
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-<img src="https://img.shields.io/badge/Amazon%20AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Amazon AWS" />
-
-<br /><br />
-
----
-
-## 🚀 Selected Products
-
-<sub>아이디어에서 멈추지 않고 직접 구현하고 운영한 프로젝트입니다.</sub>
-
-<br /><br />
-
-<table width="100%">
-  <tr>
-    <td align="center" width="50%" valign="top">
-      <a href="https://github.com/choijunhuk/dailycoding-final">
-        <img src="https://img.shields.io/badge/DailyCoding-00C25E?style=for-the-badge&logo=leetcode&logoColor=white" alt="DailyCoding" />
-      </a>
-      <br /><br />
-      <b>알고리즘 학습을 하나의 플레이 경험으로</b>
-      <br />
-      <sub>문제 풀이 · 대전 · 아케이드를 연결한 학습 플랫폼</sub>
-      <br /><br />
-      <code>React</code> <code>Node.js</code> <code>MySQL</code> <code>Docker</code>
-    </td>
-    <td align="center" width="50%" valign="top">
-      <a href="https://github.com/choijunhuk/kw-mate">
-        <img src="https://img.shields.io/badge/KW%20Mate-37C8FF?style=for-the-badge&logo=nextdotjs&logoColor=07111F" alt="KW Mate" />
-      </a>
-      <br /><br />
-      <b>광운대 구성원을 안전하게 연결</b>
-      <br />
-      <sub>학교 이메일 인증을 기반으로 한 매칭 서비스</sub>
-      <br /><br />
-      <code>Next.js</code> <code>TypeScript</code> <code>Prisma</code> <code>PostgreSQL</code>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%" valign="top">
-      <br />
-      <a href="https://github.com/choijunhuk/rusty-alarm">
-        <img src="https://img.shields.io/badge/Rusty%20Alarm-FF6B00?style=for-the-badge&logo=rust&logoColor=white" alt="Rusty Alarm" />
-      </a>
-      <br /><br />
-      <b>알람보다 실제 기상 성공에 집중</b>
-      <br />
-      <sub>Android · iOS · Wear OS를 잇는 알람 앱</sub>
-      <br /><br />
-      <code>Kotlin</code> <code>Jetpack Compose</code> <code>Rust</code>
-    </td>
-    <td align="center" width="50%" valign="top">
-      <br />
-      <a href="https://github.com/choijunhuk/coms-website">
-        <img src="https://img.shields.io/badge/COM's%20Website-7952B3?style=for-the-badge&logo=springboot&logoColor=white" alt="COM's Website" />
-      </a>
-      <br /><br />
-      <b>동아리의 활동과 운영을 한곳에서</b>
-      <br />
-      <sub>공지 · 회원 · 행사 흐름을 연결한 공식 서비스</sub>
-      <br /><br />
-      <code>React</code> <code>Spring Boot</code> <code>MySQL</code>
-    </td>
-  </tr>
-</table>
-
-<br />
+<p align="center">
+<a href="https://github.com/choijunhuk/arcade-kart-racer"><img src="./assets/tiles/lab-kart.svg" width="33.33%" alt="Kart Racer: 인터넷 멀티플레이까지 되는 3D 카트 레이싱, Godot 4"></a><a href="https://github.com/choijunhuk/sigilweaver"><img src="./assets/tiles/lab-sigilweaver.svg" width="33.33%" alt="SIGILWEAVER: 카메라 앞에서 손으로 인장을 맺는 로그라이트"></a><a href="https://github.com/choijunhuk/pocket-console"><img src="./assets/tiles/lab-pocket-console.svg" width="33.33%" alt="Pocket Console: 안드로이드 폰을 휴대용 게임기처럼"></a><br>
+<a href="https://github.com/choijunhuk/history-heroes"><img src="./assets/tiles/lab-history-heroes.svg" width="33.33%" alt="History Heroes: 역사 인물이 영웅이 되는 모바일 로그라이크, Unity 6"></a><a href="https://github.com/choijunhuk/rusty-alarm"><img src="./assets/tiles/lab-rusty-alarm.svg" width="33.33%" alt="Rusty Alarm: Compose 화면 아래 Rust로 짠 알람 로직"></a><a href="https://github.com/choijunhuk/kwtop"><img src="./assets/tiles/lab-kwtop.svg" width="33.33%" alt="kwtop: GPU까지 보여 주는 터미널 시스템 모니터, Rust"></a>
+</p>
 
 <details>
-<summary><b>📦 다른 프로젝트 9개 더 보기</b></summary>
-<br />
-<table width="100%">
-  <tr>
-    <td width="33%"><a href="https://github.com/choijunhuk/coms-member-app"><b>COMS Member App</b></a><br /><sub>회원용 모바일 앱</sub></td>
-    <td width="33%"><a href="https://github.com/choijunhuk/team-role-randomizer"><b>팀메이트 랜덤 배정</b></a><br /><sub>공정한 팀·역할 구성</sub></td>
-    <td width="33%"><a href="https://github.com/choijunhuk/LogDoctor"><b>LogDoctor</b></a><br /><sub>서버 로그 원인 분석</sub></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/choijunhuk/BugSnap"><b>BugSnap</b></a><br /><sub>스크린샷 OCR 버그 리포트</sub></td>
-    <td><a href="https://github.com/choijunhuk/PRDoctor"><b>PRDoctor</b></a><br /><sub>PR 리뷰·보안 분석</sub></td>
-    <td><a href="https://github.com/choijunhuk/gameclub"><b>GameClub</b></a><br /><sub>COMS 게임 파티 모집</sub></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/choijunhuk/saturday-food-club"><b>토요일 뭐 먹지?</b></a><br /><sub>소모임 맛집 기록</sub></td>
-    <td><a href="https://github.com/choijunhuk/kwtop"><b>kwtop</b></a><br /><sub>Rust 시스템 모니터</sub></td>
-    <td><a href="https://github.com/choijunhuk/Project-ASCENT"><b>Project ASCENT</b></a><br /><sub>덱빌딩 로그라이크</sub></td>
-  </tr>
-</table>
+<summary><b>캠퍼스와 동아리에서 쓰인 서비스 12개 더 보기</b></summary>
+<br>
+
+- [KW Mate](https://github.com/choijunhuk/kw-mate): 광운대 구성원끼리만 쓰는 매칭 앱
+- [COMS Member App](https://github.com/choijunhuk/coms-member-app): 동아리 회원용 모바일 앱
+- [COMS GameClub](https://github.com/choijunhuk/coms-gameclub): 같이 게임할 사람 모으기
+- [주점 부스](https://github.com/choijunhuk/jujeom-booth): QR로 주문하고 보상 게임까지 하는 축제 부스 앱
+- [DailyCoding](https://github.com/choijunhuk/dailycoding-final): 문제 풀이, 대전, 아케이드를 묶은 알고리즘 학습 플랫폼
+- [MassCOM](https://github.com/2026-KW-HACKATHON/27_MassCOM): 2026 KW 해커톤, 맛집 방문하고 마스코트 모으기
+- [팀메이트 랜덤 배정](https://github.com/choijunhuk/team-role-randomizer): 팀플용 공정한 팀과 역할 뽑기
+- [토요일 뭐 먹지?](https://github.com/choijunhuk/saturday-food-club): 소모임 맛집 추천과 방문 기록
+- [LogDoctor](https://github.com/choijunhuk/LogDoctor): 서버 에러 로그 원인 찾기 도우미
+- [PRDoctor](https://github.com/choijunhuk/PRDoctor): PR 리뷰와 보안 분석
+- [prdoctor-mini](https://github.com/choijunhuk/prdoctor-mini): LLM 코드 리뷰가 매번 다르게 나오는지 재 본 실험
+- [BugSnap](https://github.com/choijunhuk/BugSnap): 스크린샷에서 글자를 읽어 버그 리포트로
+
 </details>
 
-<br /><br />
+### 쓰는 기술
 
----
+<p align="center">
+<img src="https://skillicons.dev/icons?i=ts,js,kotlin,rust,py,cs,c,cpp,react,nextjs,tailwind,vite,androidstudio,swift,godot,unity,nodejs,spring,mysql,postgres,prisma,docker,githubactions,aws&perline=12" alt="TypeScript, JavaScript, Kotlin, Rust, Python, C#, C, C++, React, Next.js, Tailwind CSS, Vite, Android, Swift, Godot, Unity, Node.js, Spring, MySQL, PostgreSQL, Prisma, Docker, GitHub Actions, AWS">
+</p>
 
-## 📊 GitHub Activity
+### 깃허브 활동
 
-<sub>공개 저장소 데이터를 매일 정적 SVG로 갱신합니다.</sub>
+<p align="center">
+<img src="./assets/github-stats.svg" width="50%" alt="깃허브 한눈에: 저장소, 받은 스타, 포크, 팔로워 수"><img src="./assets/top-langs.svg" width="50%" alt="공개 저장소에서 많이 쓰는 언어 비율">
+</p>
 
-<br /><br />
+<p align="center">
+<a href="https://solved.ac/profile/megasonics"><img src="https://mazassumnida.wtf/api/generate_badge?boj=megasonics" alt="solved.ac 프로필 megasonics"></a>
+</p>
 
-<img height="195" src="./assets/github-stats.svg" alt="choijunhuk GitHub 통계" />
-<img height="195" src="./assets/top-langs.svg" alt="choijunhuk 공개 저장소 언어 비중" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/choijunhuk/choijunhuk/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/choijunhuk/choijunhuk/output/github-snake.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/choijunhuk/choijunhuk/output/github-snake.svg" alt="1년치 기여 그래프를 지나가는 스네이크">
+</picture>
 
-<br /><br />
+### 연락하기
 
----
-
-## 📚 Currently Interested In
-
-<img src="https://img.shields.io/badge/ALGORITHM-00C25E?style=for-the-badge&logo=leetcode&logoColor=white" alt="Algorithm" />
-<img src="https://img.shields.io/badge/WEB%20PRODUCT-37C8FF?style=for-the-badge&logo=googlechrome&logoColor=07111F" alt="Web Product" />
-<img src="https://img.shields.io/badge/MOBILE%20EXPERIENCE-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Mobile Experience" />
-<img src="https://img.shields.io/badge/SERVER%20RELIABILITY-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Server Reliability" />
-
-<br /><br />
-
-## 🧭 How I Build
-
-<img src="https://img.shields.io/badge/01%20OBSERVE-07111F?style=for-the-badge&logo=target&logoColor=36E4A2" alt="문제 관찰" />
-<img src="https://img.shields.io/badge/02%20BUILD-0B1F2E?style=for-the-badge&logo=codeforces&logoColor=37C8FF" alt="작게 구현" />
-<img src="https://img.shields.io/badge/03%20VERIFY-07313A?style=for-the-badge&logo=checkmarx&logoColor=36E4A2" alt="실제 검증" />
-<img src="https://img.shields.io/badge/04%20SHIP-00C25E?style=for-the-badge&logo=rocket&logoColor=white" alt="배포와 개선" />
-
-<br /><br />
-
----
-
-## 🧑‍💻 Contact
-
-함께 만들 이야기나 피드백이 있다면 편하게 연락해 주세요.
-
-<br />
-
-<a href="mailto:choijunhuk2007@gmail.com"><img src="https://img.shields.io/badge/choijunhuk2007%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-<a href="https://www.instagram.com/jh__k77/"><img src="https://img.shields.io/badge/@jh__k77-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-
-<br /><br />
-
-<img src="./assets/profile-footer.svg" width="100%" alt="Build, learn, ship" />
-
-</div>
+<p align="center">
+<a href="mailto:choijunhuk2007@gmail.com"><img src="./assets/tiles/contact-mail.svg" width="33.33%" alt="메일 보내기: choijunhuk2007@gmail.com"></a><a href="https://www.instagram.com/jh__k77/"><img src="./assets/tiles/contact-instagram.svg" width="33.33%" alt="인스타그램 @jh__k77"></a><a href="https://coms.kw.ac.kr"><img src="./assets/tiles/contact-coms.svg" width="33.33%" alt="COM's 사이트 coms.kw.ac.kr"></a>
+</p>

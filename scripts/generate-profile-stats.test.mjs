@@ -82,9 +82,9 @@ test("rendered cards contain readable labels and escape dynamic text", () => {
     { name: "Rust & C", bytes: 250, percentage: 20 },
   ]);
 
-  assert.match(statsCard, /GitHub Snapshot/);
+  assert.match(statsCard, /깃허브 한눈에/);
   assert.match(statsCard, /&lt;megasonics&gt;/);
   assert.doesNotMatch(statsCard, /<megasonics>/);
-  assert.match(languageCard, /Top Languages/);
+  assert.match(languageCard, /많이 쓰는 언어/);
   assert.match(languageCard, /Rust &amp; C/);
 });

@@ -1,58 +1,33 @@
-<svg width="495" height="195" viewBox="0 0 495 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Top Languages">
-  <defs>
-    <linearGradient id="card-bg" x1="16" y1="8" x2="480" y2="190" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#07111F"/>
-      <stop offset="0.58" stop-color="#0B1F2E"/>
-      <stop offset="1" stop-color="#07313A"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="24" y1="0" x2="460" y2="0" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#36E4A2"/>
-      <stop offset="1" stop-color="#37C8FF"/>
-    </linearGradient>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M28 0H0V28" stroke="#8EE8DB" stroke-opacity="0.05"/>
-    </pattern>
-  </defs>
-  <rect x="1" y="1" width="493" height="193" rx="15" fill="url(#card-bg)" stroke="#284B5D"/>
-  <rect x="1" y="1" width="493" height="193" rx="15" fill="url(#grid)"/>
-  <rect x="22" y="20" width="5" height="5" rx="2.5" fill="#36E4A2"/>
-  <text x="38" y="28" fill="#F3F8FA" font-family="Arial, sans-serif" font-size="15" font-weight="700">Top Languages</text>
-  <text x="472" y="28" fill="#7F9AA8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" text-anchor="end">PUBLIC SOURCE BYTES</text>
-  <path d="M22 42H473" stroke="#284B5D"/>
-  <rect x="22.00" y="58" width="137.70" height="10" fill="#36E4A2"/>
-  <rect x="159.70" y="58" width="109.95" height="10" fill="#F7DF1E"/>
-  <rect x="269.65" y="58" width="77.24" height="10" fill="#3178C6"/>
-  <rect x="346.89" y="58" width="62.39" height="10" fill="#36E4A2"/>
-  <rect x="409.29" y="58" width="47.68" height="10" fill="#E34F26"/>
-  <rect x="456.97" y="58" width="16.03" height="10" fill="#3776AB"/>
-  <g transform="translate(22 96)">
-    <circle cx="5" cy="-4" r="5" fill="#36E4A2"/>
-    <text x="17" y="0" fill="#DCE8EE" font-family="Arial, sans-serif" font-size="12" font-weight="600">C#</text>
-    <text x="205" y="0" fill="#7F9AA8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" text-anchor="end">30.5%</text>
+<svg width="600" height="300" viewBox="0 0 600 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="많이 쓰는 언어">
+  <title>많이 쓰는 언어</title>
+  <rect x="10" y="10" width="580" height="280" rx="36" fill="#1C1A2E"/>
+  <defs><clipPath id="bar"><rect x="50" y="104" width="500" height="20" rx="10"/></clipPath></defs>
+  <text x="50" y="78" fill="#FFFFFF" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Arial, sans-serif" font-size="24" font-weight="800">많이 쓰는 언어</text>
+  <text x="550" y="78" fill="#CFCBE6" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Arial, sans-serif" font-size="16" text-anchor="end">공개 저장소 기준</text>
+  <g clip-path="url(#bar)">
+    <rect x="50.00" y="104" width="152.31" height="20" fill="#7DFFB3"/>
+    <rect x="202.31" y="104" width="121.63" height="20" fill="#F7DF1E"/>
+    <rect x="323.94" y="104" width="86.58" height="20" fill="#3178C6"/>
+    <rect x="410.51" y="104" width="69.02" height="20" fill="#7DFFB3"/>
+    <rect x="479.53" y="104" width="52.74" height="20" fill="#E34F26"/>
+    <rect x="532.27" y="104" width="17.73" height="20" fill="#3776AB"/>
   </g>
-  <g transform="translate(257 96)">
-    <circle cx="5" cy="-4" r="5" fill="#F7DF1E"/>
-    <text x="17" y="0" fill="#DCE8EE" font-family="Arial, sans-serif" font-size="12" font-weight="600">JavaScript</text>
-    <text x="205" y="0" fill="#7F9AA8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" text-anchor="end">24.4%</text>
-  </g>
-  <g transform="translate(22 124)">
-    <circle cx="5" cy="-4" r="5" fill="#3178C6"/>
-    <text x="17" y="0" fill="#DCE8EE" font-family="Arial, sans-serif" font-size="12" font-weight="600">TypeScript</text>
-    <text x="205" y="0" fill="#7F9AA8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" text-anchor="end">17.1%</text>
-  </g>
-  <g transform="translate(257 124)">
-    <circle cx="5" cy="-4" r="5" fill="#36E4A2"/>
-    <text x="17" y="0" fill="#DCE8EE" font-family="Arial, sans-serif" font-size="12" font-weight="600">GDScript</text>
-    <text x="205" y="0" fill="#7F9AA8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" text-anchor="end">13.8%</text>
-  </g>
-  <g transform="translate(22 152)">
-    <circle cx="5" cy="-4" r="5" fill="#E34F26"/>
-    <text x="17" y="0" fill="#DCE8EE" font-family="Arial, sans-serif" font-size="12" font-weight="600">HTML</text>
-    <text x="205" y="0" fill="#7F9AA8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" text-anchor="end">10.6%</text>
-  </g>
-  <g transform="translate(257 152)">
-    <circle cx="5" cy="-4" r="5" fill="#3776AB"/>
-    <text x="17" y="0" fill="#DCE8EE" font-family="Arial, sans-serif" font-size="12" font-weight="600">Python</text>
-    <text x="205" y="0" fill="#7F9AA8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" text-anchor="end">3.6%</text>
-  </g>
+  <circle cx="57" cy="166" r="7" fill="#7DFFB3"/>
+  <text x="74" y="172" fill="#FFFFFF" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Arial, sans-serif" font-size="18" font-weight="600">C#</text>
+  <text x="280" y="172" fill="#CFCBE6" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Arial, sans-serif" font-size="16" text-anchor="end">30.5%</text>
+  <circle cx="327" cy="166" r="7" fill="#F7DF1E"/>
+  <text x="344" y="172" fill="#FFFFFF" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Arial, sans-serif" font-size="18" font-weight="600">JavaScript</text>
+  <text x="550" y="172" fill="#CFCBE6" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Arial, sans-serif" font-size="16" text-anchor="end">24.3%</text>
+  <circle cx="57" cy="206" r="7" fill="#3178C6"/>
+  <text x="74" y="212" fill="#FFFFFF" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Arial, sans-serif" font-size="18" font-weight="600">TypeScript</text>
+  <text x="280" y="212" fill="#CFCBE6" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Arial, sans-serif" font-size="16" text-anchor="end">17.3%</text>
+  <circle cx="327" cy="206" r="7" fill="#7DFFB3"/>
+  <text x="344" y="212" fill="#FFFFFF" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Arial, sans-serif" font-size="18" font-weight="600">GDScript</text>
+  <text x="550" y="212" fill="#CFCBE6" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Arial, sans-serif" font-size="16" text-anchor="end">13.8%</text>
+  <circle cx="57" cy="246" r="7" fill="#E34F26"/>
+  <text x="74" y="252" fill="#FFFFFF" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Arial, sans-serif" font-size="18" font-weight="600">HTML</text>
+  <text x="280" y="252" fill="#CFCBE6" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Arial, sans-serif" font-size="16" text-anchor="end">10.5%</text>
+  <circle cx="327" cy="246" r="7" fill="#3776AB"/>
+  <text x="344" y="252" fill="#FFFFFF" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Arial, sans-serif" font-size="18" font-weight="600">Python</text>
+  <text x="550" y="252" fill="#CFCBE6" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Arial, sans-serif" font-size="16" text-anchor="end">3.5%</text>
 </svg>
