@@ -1,9 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440" role="img" aria-label="안녕하세요, 저는 최준혁입니다">
 <title>안녕하세요, 저는 최준혁입니다</title>
 <style>
-  @keyframes rise { from { opacity: 0; transform: translateY(-140px); } to { opacity: 1; transform: translateY(0); } }
-  .rise { opacity: 0; animation: rise 0.7s cubic-bezier(0.2, 0.9, 0.25, 1.15) forwards; }
-  @media (prefers-reduced-motion: reduce) { .rise { opacity: 1; animation: none; } }
+@keyframes twinkle { 0%, 70% { transform: rotate(0deg) scale(1); } 82% { transform: rotate(45deg) scale(0.6); } 94%, 100% { transform: rotate(90deg) scale(1); } }
+.twinkle { transform-box: fill-box; transform-origin: center; animation: twinkle 3.6s ease-in-out infinite both; }
+@keyframes rise { from { opacity: 0; transform: translateY(-140px); } }
+.rise { animation: rise 0.7s cubic-bezier(0.2, 0.9, 0.25, 1.15) both; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
 </style>
 <defs>
 <clipPath id="frame"><rect x="10" y="10" width="780" height="420" rx="36"/></clipPath>
@@ -53,8 +55,8 @@
 </defs>
 <g clip-path="url(#frame)">
 <rect x="10" y="10" width="780" height="420" fill="#5B3CF5"/>
-<path d="M700 58C705.44 86.56 705.44 86.56 734 92C705.44 97.44 705.44 97.44 700 126C694.56 97.44 694.56 97.44 666 92C694.56 86.56 694.56 86.56 700 58Z" fill="#FFC53D"/>
-<path d="M650 136C652.24 147.76 652.24 147.76 664 150C652.24 152.24 652.24 152.24 650 164C647.76 152.24 647.76 152.24 636 150C647.76 147.76 647.76 147.76 650 136Z" fill="#D8D0FF"/>
+<g class="twinkle" style="animation-delay:1.1s"><path d="M700 58C705.44 86.56 705.44 86.56 734 92C705.44 97.44 705.44 97.44 700 126C694.56 97.44 694.56 97.44 666 92C694.56 86.56 694.56 86.56 700 58Z" fill="#FFC53D"/></g>
+<g class="twinkle" style="animation-delay:1.9s"><path d="M650 136C652.24 147.76 652.24 147.76 664 150C652.24 152.24 652.24 152.24 650 164C647.76 152.24 647.76 152.24 636 150C647.76 147.76 647.76 147.76 650 136Z" fill="#D8D0FF"/></g>
 <g fill="#D8D0FF" transform="translate(62 102) scale(0.03000 -0.03000)"><use href="#bold-c548" x="0"/><use href="#bold-b155" x="920"/><use href="#bold-d558" x="1840"/><use href="#bold-c138" x="2760"/><use href="#bold-c694" x="3680"/><use href="#bold-2c" x="4600"/><use href="#bold-c800" x="5152"/><use href="#bold-b294" x="6072"/></g>
 <g fill="#FFFFFF" transform="translate(56 282) scale(0.17600 -0.17600)"><use href="#display-cd5c" x="0" class="rise" style="animation-delay:0.15s"/><use href="#display-c900" x="830" class="rise" style="animation-delay:0.27s"/><use href="#display-d601" x="1670" class="rise" style="animation-delay:0.39s"/></g>
 <g fill="#D8D0FF" transform="translate(62 350) scale(0.02600 -0.02600)"><use href="#body-b5a0" x="0"/><use href="#body-c624" x="920"/><use href="#body-b978" x="1840"/><use href="#body-c544" x="2985"/><use href="#body-c774" x="3905"/><use href="#body-b514" x="4825"/><use href="#body-c5b4" x="5745"/><use href="#body-b97c" x="6665"/><use href="#body-b05d" x="7810"/><use href="#body-ae4c" x="8730"/><use href="#body-c9c0" x="9650"/><use href="#body-b9cc" x="10795"/><use href="#body-b4e4" x="11715"/><use href="#body-c5b4" x="12635"/><use href="#body-c11c" x="13555"/></g>

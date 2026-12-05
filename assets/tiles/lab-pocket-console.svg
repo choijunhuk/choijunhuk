@@ -1,5 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240" role="img" aria-label="Pocket Console: 안드로이드 폰을 휴대용 게임기처럼">
 <title>Pocket Console: 안드로이드 폰을 휴대용 게임기처럼</title>
+<style>
+@keyframes jump { 0%, 45%, 100% { transform: translateY(0); } 60% { transform: translateY(-11px); } 75% { transform: translateY(0); } }
+.jump { animation: jump 1.7s ease-in-out infinite both; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
 <defs>
 <clipPath id="frame"><rect x="10" y="10" width="380" height="220" rx="30"/></clipPath>
 <path id="display-50" d="M456 181H300V0H60V750H438Q696 750 696 473Q696 412 684 359Q672 306 644 266Q615 227 570 204Q524 181 456 181ZM355 558H300V373H355Q399 373 418 382Q438 391 438 424V508Q438 540 418 549Q399 558 355 558Z"/>
@@ -39,7 +44,7 @@
 </defs>
 <g clip-path="url(#frame)">
 <rect x="10" y="10" width="380" height="220" fill="#D7EBFF"/>
-<rect x="305" y="146" width="56" height="66" rx="10" fill="#06305E"/><rect x="313" y="154" width="40" height="26" rx="4" fill="#D7EBFF"/><path d="M319 196h14M326 189v14" stroke="#D7EBFF" stroke-width="4" stroke-linecap="round"/><circle cx="347" cy="196" r="5" fill="#D7EBFF"/>
+<rect x="305" y="146" width="56" height="66" rx="10" fill="#06305E"/><rect x="313" y="154" width="40" height="26" rx="4" fill="#D7EBFF"/><path d="M318 175h30" stroke="#06305E" stroke-width="2" stroke-linecap="round"/><g class="jump"><rect x="322" y="166" width="8" height="8" rx="1.5" fill="#06305E"/></g><path d="M319 196h14M326 189v14" stroke="#D7EBFF" stroke-width="4" stroke-linecap="round"/><circle cx="347" cy="196" r="5" fill="#D7EBFF"/>
 <g fill="#06305E" transform="translate(40 100) scale(0.03600 -0.03600)"><use href="#display-50" x="0"/><use href="#display-6f" x="708"/><use href="#display-63" x="1416"/><use href="#display-6b" x="1967"/><use href="#display-65" x="2639"/><use href="#display-74" x="3317"/><use href="#display-43" x="4054"/><use href="#display-6f" x="4654"/><use href="#display-6e" x="5362"/><use href="#display-73" x="6076"/><use href="#display-6f" x="6707"/><use href="#display-6c" x="7415"/><use href="#display-65" x="7786"/></g>
 <g fill="#06305E" transform="translate(42 146) scale(0.01900 -0.01900)"><use href="#body-c548" x="0"/><use href="#body-b4dc" x="920"/><use href="#body-b85c" x="1840"/><use href="#body-c774" x="2760"/><use href="#body-b4dc" x="3680"/><use href="#body-d3f0" x="4825"/><use href="#body-c744" x="5745"/></g>
 <g fill="#06305E" transform="translate(42 175) scale(0.01900 -0.01900)"><use href="#body-d734" x="0"/><use href="#body-b300" x="920"/><use href="#body-c6a9" x="1840"/><use href="#body-ac8c" x="2985"/><use href="#body-c784" x="3905"/><use href="#body-ae30" x="4825"/><use href="#body-cc98" x="5745"/><use href="#body-b7fc" x="6665"/></g>

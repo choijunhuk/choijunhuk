@@ -1,5 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="440" viewBox="0 0 400 440" role="img" aria-label="DEBUG TILL DAWN: 새벽까지 몰려드는 버그를 코드로 쓸어 담는 로그라이크">
 <title>DEBUG TILL DAWN: 새벽까지 몰려드는 버그를 코드로 쓸어 담는 로그라이크</title>
+<style>
+@keyframes sunrise { from { transform: translateY(48px); } }
+.sunrise { animation: sunrise 2.4s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+@keyframes scuttle { 0%, 60%, 100% { transform: translateX(0) rotate(0deg); } 64% { transform: translateX(-6px) rotate(-8deg); } 68% { transform: translateX(6px) rotate(8deg); } 72% { transform: translateX(-5px) rotate(-6deg); } 76% { transform: translateX(4px) rotate(4deg); } 80% { transform: translateX(0) rotate(0deg); } }
+.scuttle { transform-box: fill-box; transform-origin: center; animation: scuttle 3.4s ease-in-out infinite both; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
 <defs>
 <clipPath id="frame"><rect x="10" y="10" width="380" height="420" rx="36"/></clipPath>
 <path id="bold-d50c" d="M113 813H804V713H113ZM120 596H796V496H120ZM231 774H364V532H231ZM553 774H686V532H553ZM40 449H878V345H40ZM136 294H776V63H269V-23H137V152H645V199H136ZM137 14H801V-83H137Z"/>
@@ -57,13 +64,13 @@
 <rect x="10" y="10" width="380" height="420" fill="#FFC53D"/>
 <rect x="46" y="40" width="120.89" height="38" rx="19" fill="#3D2400"/>
 <g fill="#FFC53D" transform="translate(63 65.48) scale(0.01800 -0.01800)"><use href="#bold-d50c" x="0"/><use href="#bold-b808" x="920"/><use href="#bold-c774" x="1840"/><use href="#bold-ac00" x="2987"/><use href="#bold-b2a5" x="3907"/></g>
-<circle cx="300" cy="144" r="74" fill="#FFE7A8"/>
+<g class="sunrise"><circle cx="300" cy="144" r="74" fill="#FFE7A8"/></g>
 <rect x="190" y="142" width="220" height="6" rx="3" fill="#3D2400"/>
-<path d="M286 68l-16 -10M314 68l16 -10" stroke="#3D2400" stroke-width="5" stroke-linecap="round"/><path d="M286 80l-16 -4M314 80l16 -4" stroke="#3D2400" stroke-width="5" stroke-linecap="round"/><path d="M286 92l-16 2M314 92l16 2" stroke="#3D2400" stroke-width="5" stroke-linecap="round"/>
+<g class="scuttle" style="animation-delay:1.6s"><path d="M286 68l-16 -10M314 68l16 -10" stroke="#3D2400" stroke-width="5" stroke-linecap="round"/><path d="M286 80l-16 -4M314 80l16 -4" stroke="#3D2400" stroke-width="5" stroke-linecap="round"/><path d="M286 92l-16 2M314 92l16 2" stroke="#3D2400" stroke-width="5" stroke-linecap="round"/>
 <ellipse cx="300" cy="80" rx="19" ry="25" fill="#3D2400"/>
 <circle cx="300" cy="50" r="12" fill="#3D2400"/>
 <path d="M295 40l-10 -16M305 40l10 -16" stroke="#3D2400" stroke-width="4.5" stroke-linecap="round"/>
-<path d="M300 60v42" stroke="#FFC53D" stroke-width="3"/>
+<path d="M300 60v42" stroke="#FFC53D" stroke-width="3"/></g>
 <g fill="#3D2400" transform="translate(43 214) scale(0.05200 -0.05200)"><use href="#display-44" x="0"/><use href="#display-45" x="774"/><use href="#display-42" x="1410"/><use href="#display-55" x="2120"/><use href="#display-47" x="2848"/></g>
 <g fill="#3D2400" transform="translate(43 267.04) scale(0.05200 -0.05200)"><use href="#display-54" x="0"/><use href="#display-49" x="600"/><use href="#display-4c" x="960"/><use href="#display-4c" x="1506"/><use href="#display-44" x="2352"/><use href="#display-41" x="3126"/><use href="#display-57" x="3857"/><use href="#display-4e" x="4842"/></g>
 <g fill="#3D2400" transform="translate(46 317.04) scale(0.02100 -0.02100)"><use href="#body-c0c8" x="0"/><use href="#body-bcbd" x="920"/><use href="#body-ae4c" x="1840"/><use href="#body-c9c0" x="2760"/><use href="#body-bab0" x="3905"/><use href="#body-b824" x="4825"/><use href="#body-b4dc" x="5745"/><use href="#body-b294" x="6665"/><use href="#body-bc84" x="7810"/><use href="#body-adf8" x="8730"/><use href="#body-b97c" x="9650"/></g>

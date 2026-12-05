@@ -153,19 +153,116 @@ ${this.text("bold", label, x + 17, top + height / 2 + size * 0.36, size, fg)}`;
   }
 }
 
-function shell(canvas, { label, bg, body, rx = 36, motion = false }) {
+// ---------------------------------------------------------------- motion
+
+// NetLab's network, as offsets from its first node. The packet animation walks
+// PACKET_ROUTE along these edges and rests at PACKET_REST, halfway down 0-2.
+const NET_NODES = [
+  [0, 0],
+  [120, -30],
+  [40, 110],
+  [150, 90],
+];
+const NET_EDGES = [
+  [0, 1],
+  [0, 2],
+  [1, 3],
+  [2, 3],
+  [1, 2],
+];
+const PACKET_ROUTE = [0, 1, 3, 2, 0];
+const PACKET_REST = [20, 55];
+
+function packetFrames() {
+  const leg = 88 / (PACKET_ROUTE.length - 1);
+  return PACKET_ROUTE.map((node, index) => {
+    const [dx, dy] = NET_NODES[node];
+    const arrive = round(index * leg);
+    const leave = index === PACKET_ROUTE.length - 1 ? 100 : round(index * leg + 6);
+    return `${arrive}%, ${leave}% { transform: translate(${dx}px, ${dy}px); }`;
+  }).join(" ");
+}
+
+// Animations, keyed by the class that triggers them; shell() embeds the rules a
+// tile uses. Every element's own style is the finished drawing and the
+// keyframes only move away from it, so with motion reduced (all animation off)
+// or in a still frame the tile is complete. Loops idle for most of a cycle and
+// use different lengths, so a page of tiles never moves in lockstep.
+const MOTION = {
+  // Hero name: the letters drop in one after another, once.
+  rise: `@keyframes rise { from { opacity: 0; transform: translateY(-140px); } }
+.rise { animation: rise 0.7s cubic-bezier(0.2, 0.9, 0.25, 1.15) both; }`,
+  // A four-point star looks the same after a quarter turn, so the loop is seamless.
+  twinkle: `@keyframes twinkle { 0%, 70% { transform: rotate(0deg) scale(1); } 82% { transform: rotate(45deg) scale(0.6); } 94%, 100% { transform: rotate(90deg) scale(1); } }
+.twinkle { transform-box: fill-box; transform-origin: center; animation: twinkle 3.6s ease-in-out infinite both; }`,
+  bob: `@keyframes bob { 0%, 55%, 100% { transform: translateY(0) rotate(0deg); } 66% { transform: translateY(-10px) rotate(-6deg); } 78% { transform: translateY(0) rotate(4deg); } 86% { transform: translateY(-3px) rotate(0deg); } 92% { transform: translateY(0) rotate(0deg); } }
+.bob { transform-box: fill-box; transform-origin: center bottom; animation: bob 4.4s ease-in-out infinite both; }`,
+  // Hidden at rest: the ring only exists while it pulses.
+  ping: `@keyframes ping { 0% { opacity: 0.6; transform: scale(1); } 60%, 100% { opacity: 0; transform: scale(1.45); } }
+.ping { opacity: 0; transform-box: fill-box; transform-origin: center; animation: ping 2.6s cubic-bezier(0.2, 0.6, 0.3, 1) infinite both; }`,
+  type: `@keyframes type { 0%, 6% { opacity: 0; } 8%, 80% { opacity: 1; } 82%, 100% { opacity: 0; } }
+.type { animation: type 5s linear infinite both; }`,
+  blink: `@keyframes blink { 50% { opacity: 0; } }
+.blink { animation: blink 1s steps(1, end) infinite; }`,
+  spin: `@keyframes spin { to { transform: rotate(360deg); } }
+.spin { transform-box: fill-box; transform-origin: center; animation: spin 18s linear infinite; }`,
+  swing: `@keyframes swing { 0%, 50%, 100% { transform: rotate(0deg); } 60% { transform: rotate(-14deg); } 70% { transform: rotate(12deg); } 80% { transform: rotate(-4deg); } 88% { transform: rotate(0deg); } }
+.swing { transform-box: fill-box; transform-origin: 50% 85%; animation: swing 3.8s ease-in-out infinite both; }`,
+  // Runs on the same 3.8s clock as swing, flashing on the forward stroke.
+  signal: `@keyframes signal { 0%, 58%, 100% { opacity: 1; } 66% { opacity: 0.15; } 74% { opacity: 1; } }
+.signal { animation: signal 3.8s ease-in-out infinite both; }`,
+  sunrise: `@keyframes sunrise { from { transform: translateY(48px); } }
+.sunrise { animation: sunrise 2.4s cubic-bezier(0.2, 0.7, 0.2, 1) both; }`,
+  scuttle: `@keyframes scuttle { 0%, 60%, 100% { transform: translateX(0) rotate(0deg); } 64% { transform: translateX(-6px) rotate(-8deg); } 68% { transform: translateX(6px) rotate(8deg); } 72% { transform: translateX(-5px) rotate(-6deg); } 76% { transform: translateX(4px) rotate(4deg); } 80% { transform: translateX(0) rotate(0deg); } }
+.scuttle { transform-box: fill-box; transform-origin: center; animation: scuttle 3.4s ease-in-out infinite both; }`,
+  hop: `@keyframes hop { 0%, 70%, 100% { transform: translateY(0); } 77% { transform: translateY(-12px); } 84% { transform: translateY(0); } 88% { transform: translateY(-3px); } 92% { transform: translateY(0); } }
+.hop { animation: hop 4.2s ease-in-out infinite both; }`,
+  // Drawn under the nodes, so the packet disappears into each one it reaches.
+  packet: `@keyframes packet { ${packetFrames()} }
+.packet { transform: translate(${PACKET_REST[0]}px, ${PACKET_REST[1]}px); animation: packet 6.4s ease-in-out infinite both; }`,
+  // CHIP-8 draws sprites a row at a time; each row of the 8 is its own group.
+  drw: `@keyframes drw { 0%, 4% { opacity: 0; } 5%, 86% { opacity: 1; } 87%, 100% { opacity: 0; } }
+.drw { animation: drw 4.8s linear infinite both; }`,
+  flutter: `@keyframes flutter { 0%, 100% { transform: skewY(0deg) scaleX(1); } 30% { transform: skewY(-7deg) scaleX(0.94); } 70% { transform: skewY(4deg) scaleX(0.98); } }
+.flutter { transform-box: fill-box; transform-origin: left center; animation: flutter 1.9s ease-in-out infinite; }`,
+  jump: `@keyframes jump { 0%, 45%, 100% { transform: translateY(0); } 60% { transform: translateY(-11px); } 75% { transform: translateY(0); } }
+.jump { animation: jump 1.7s ease-in-out infinite both; }`,
+  shoot: `@keyframes shoot { 0%, 50% { opacity: 1; transform: translateX(0); } 60% { opacity: 1; transform: translateX(-8px); } 68% { opacity: 0; transform: translateX(48px); } 70% { opacity: 0; transform: translateX(0); } 82%, 100% { opacity: 1; transform: translateX(0); } }
+.shoot { animation: shoot 3.6s ease-in infinite both; }`,
+  ring: `@keyframes ring { 0%, 64%, 100% { transform: rotate(0deg); } 67% { transform: rotate(-12deg); } 70% { transform: rotate(12deg); } 73% { transform: rotate(-10deg); } 76% { transform: rotate(10deg); } 79% { transform: rotate(-5deg); } 82% { transform: rotate(0deg); } }
+.ring { transform-box: fill-box; transform-origin: center; animation: ring 4s linear infinite both; }`,
+  eq: `@keyframes eq { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(0.5); } }
+.eq { transform-box: fill-box; transform-origin: center bottom; animation: eq 1.8s ease-in-out infinite both; }`,
+};
+
+export const REDUCED_MOTION = "@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }";
+
+// Wraps artwork in a group that a MOTION rule animates. Always a group: a CSS
+// transform would replace an element's own transform attribute, not add to it.
+function moving(name, content, { delay = 0, duration = 0 } = {}) {
+  const timing = [delay ? `animation-delay:${round(delay)}s` : "", duration ? `animation-duration:${round(duration)}s` : ""]
+    .filter(Boolean)
+    .join(";");
+  return `<g class="${name}"${timing ? ` style="${timing}"` : ""}>${content}</g>`;
+}
+
+// The <style> for the motion classes a tile's markup uses.
+function motionStyle(body) {
+  const names = new Set([...body.matchAll(/class="([^"]+)"/g)].flatMap((match) => match[1].split(" ")));
+  if (!names.size) return "";
+  const rules = [...names].map((name) => {
+    if (!MOTION[name]) throw new Error(`No motion rule for class "${name}"`);
+    return MOTION[name];
+  });
+  return `<style>\n${rules.join("\n")}\n${REDUCED_MOTION}\n</style>\n`;
+}
+
+function shell(canvas, { label, bg, body, rx = 36 }) {
   const { width, height } = canvas;
   const inner = { x: MARGIN, y: MARGIN, w: width - MARGIN * 2, h: height - MARGIN * 2 };
-  const style = motion
-    ? `<style>
-  @keyframes rise { from { opacity: 0; transform: translateY(-140px); } to { opacity: 1; transform: translateY(0); } }
-  .rise { opacity: 0; animation: rise 0.7s cubic-bezier(0.2, 0.9, 0.25, 1.15) forwards; }
-  @media (prefers-reduced-motion: reduce) { .rise { opacity: 1; animation: none; } }
-</style>\n`
-    : "";
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="${escapeXml(label)}">
 <title>${escapeXml(label)}</title>
-${style}<defs>
+${motionStyle(body)}<defs>
 <clipPath id="frame"><rect x="${inner.x}" y="${inner.y}" width="${inner.w}" height="${inner.h}" rx="${rx}"/></clipPath>
 ${canvas.defs()}
 </defs>
@@ -196,27 +293,28 @@ const art = {
 <circle cx="100" cy="54" r="14" fill="${K.wineSoft}"/>
 <path d="M74 92a26 22 0 0 1 52 0z" fill="${K.wineSoft}"/>
 <rect x="26" y="122" width="148" height="38" rx="19" fill="${K.wine}"/>
-${[52, 74, 96, 118].map((cx) => `<circle cx="${cx}" cy="141" r="5.5" fill="${K.wineSoft}"/>`).join("")}
-<rect x="136" y="129" width="3" height="24" rx="1.5" fill="${K.white}"/>
+${[52, 74, 96, 118].map((cx, i) => moving("type", `<circle cx="${cx}" cy="141" r="5.5" fill="${K.wineSoft}"/>`, { delay: i * 0.3 })).join("")}
+${moving("blink", `<rect x="136" y="129" width="3" height="24" rx="1.5" fill="${K.white}"/>`)}
 <rect x="26" y="174" width="148" height="40" rx="20" fill="${K.wineSoft}"/>
 </g>
 ${cv.text("bold", "로그인", x + 100, y + 201, 17, K.wineDeep, { anchor: "middle", overlay: true })}
-<g transform="translate(${x + 186} ${y + 14})">
-${[0, 60, 120, 180, 240, 300].map((deg) => `<ellipse cx="0" cy="-11" rx="6" ry="11" fill="${K.white}" transform="rotate(${deg})"/>`).join("")}
-<circle r="6" fill="${K.sun}"/>
-</g>`;
+<g transform="translate(${x + 186} ${y + 14})">${moving(
+      "spin",
+      `${[0, 60, 120, 180, 240, 300].map((deg) => `<ellipse cx="0" cy="-11" rx="6" ry="11" fill="${K.white}" transform="rotate(${deg})"/>`).join("")}<circle r="6" fill="${K.sun}"/>`,
+    )}</g>`;
   },
 
   phone(x, y) {
     const arc = (cx, flip) =>
       `<path d="M${cx} ${y - 34}a${flip * 34} 34 0 0 ${flip > 0 ? 1 : 0} 0 68" stroke="${K.skySoft}" stroke-width="7" stroke-linecap="round" fill="none"/>`;
-    return `<g transform="translate(${x} ${y}) rotate(-16)">
+    const handset = `<g transform="translate(${x} ${y}) rotate(-16)">
 <rect x="-34" y="-62" width="68" height="124" rx="16" fill="${K.white}"/>
 <rect x="-26" y="-50" width="52" height="90" rx="8" fill="${K.skyDeep}"/>
 <circle cx="0" cy="-5" r="12" fill="${K.sun}"/>
 <rect x="-10" y="49" width="20" height="5" rx="2.5" fill="${K.skyDeep}"/>
-</g>
-${arc(x + 52, 1)}${arc(x + 72, 1)}${arc(x - 52, -1)}${arc(x - 72, -1)}`;
+</g>`;
+    return `${moving("swing", handset)}
+${moving("signal", `${arc(x + 52, 1)}${arc(x - 52, -1)}`)}${moving("signal", `${arc(x + 72, 1)}${arc(x - 72, -1)}`, { delay: 0.1 })}`;
   },
 
   dawnBug(x, y) {
@@ -226,13 +324,15 @@ ${arc(x + 52, 1)}${arc(x + 72, 1)}${arc(x - 52, -1)}${arc(x - 72, -1)}`;
           `<path d="M${x - 14} ${y + dy}l-16 ${dy / 2 - 4}M${x + 14} ${y + dy}l16 ${dy / 2 - 4}" stroke="${K.sunDeep}" stroke-width="5" stroke-linecap="round"/>`,
       )
       .join("");
-    return `<circle cx="${x}" cy="${y + 64}" r="74" fill="${K.sunSoft}"/>
-<rect x="${x - 110}" y="${y + 62}" width="220" height="6" rx="3" fill="${K.sunDeep}"/>
-${legs}
+    const bug = `${legs}
 <ellipse cx="${x}" cy="${y}" rx="19" ry="25" fill="${K.sunDeep}"/>
 <circle cx="${x}" cy="${y - 30}" r="12" fill="${K.sunDeep}"/>
 <path d="M${x - 5} ${y - 40}l-10 -16M${x + 5} ${y - 40}l10 -16" stroke="${K.sunDeep}" stroke-width="4.5" stroke-linecap="round"/>
 <path d="M${x} ${y - 20}v42" stroke="${K.sun}" stroke-width="3"/>`;
+    // The bug starts fidgeting once the sun is up.
+    return `${moving("sunrise", `<circle cx="${x}" cy="${y + 64}" r="74" fill="${K.sunSoft}"/>`)}
+<rect x="${x - 110}" y="${y + 62}" width="220" height="6" rx="3" fill="${K.sunDeep}"/>
+${moving("scuttle", bug, { delay: 1.6 })}`;
   },
 
   club(cv, x, y) {
@@ -246,9 +346,12 @@ ${legs}
 <circle cx="26" cy="26" r="7" fill="#FF6B6B"/><circle cx="48" cy="26" r="7" fill="${K.sun}"/><circle cx="70" cy="26" r="7" fill="${K.mint}"/>
 <rect x="0" y="50" width="240" height="3" fill="${K.lavender}"/>
 ${people
-  .map(
-    ([cx, fill]) =>
+  .map(([cx, fill], i) =>
+    moving(
+      "hop",
       `<circle cx="${cx}" cy="104" r="30" fill="${fill}"/><circle cx="${cx}" cy="96" r="11" fill="${K.white}"/><path d="M${cx - 18} 124a18 15 0 0 1 36 0z" fill="${K.white}"/>`,
+      { delay: i * 0.14 },
+    ),
   )
   .join("")}
 <rect x="22" y="152" width="196" height="56" rx="16" fill="${K.violetSoft}"/>
@@ -257,21 +360,9 @@ ${cv.text("bold", "신입 부원 모집 중", x + 120, y + 188, 19, K.violetDeep
   },
 
   network(x, y) {
-    const nodes = [
-      [0, 0],
-      [120, -30],
-      [40, 110],
-      [150, 90],
-    ];
-    const edges = [
-      [0, 1],
-      [0, 2],
-      [1, 3],
-      [2, 3],
-      [1, 2],
-    ];
+    const nodes = NET_NODES;
     const at = ([nx, ny]) => [x + nx, y + ny];
-    const lines = edges
+    const lines = NET_EDGES
       .map(([a, b]) => {
         const [x1, y1] = at(nodes[a]);
         const [x2, y2] = at(nodes[b]);
@@ -286,8 +377,10 @@ ${cv.text("bold", "신입 부원 모집 중", x + 120, y + 188, 19, K.violetDeep
           : `<circle cx="${cx}" cy="${cy}" r="24" fill="${K.white}" stroke="${K.mintDeep}" stroke-width="5"/>`;
       })
       .join("");
-    const [px, py] = at([20, 55]);
-    return `${lines}${dots}<rect x="${px - 12}" y="${py - 9}" width="24" height="18" rx="5" fill="${K.sun}" stroke="${K.mintDeep}" stroke-width="3"/>`;
+    // Drawn at the first node and moved to PACKET_REST (or along the route) by
+    // the packet rule, between the edges and the nodes so it can slip into them.
+    const packet = moving("packet", `<rect x="${x - 12}" y="${y - 9}" width="24" height="18" rx="5" fill="${K.sun}" stroke="${K.mintDeep}" stroke-width="3"/>`);
+    return `${lines}${packet}${dots}`;
   },
 
   chip(x, y) {
@@ -303,9 +396,15 @@ ${cv.text("bold", "신입 부원 모집 중", x + 120, y + 188, 19, K.violetDeep
       );
     }
     const eight = ["011110", "100001", "011110", "100001", "100001", "011110"]
-      .flatMap((row, r) =>
-        [...row].map((bit, c) =>
-          bit === "1" ? `<rect x="${x + cell * (3 + c)}" y="${y + cell * (3 + r)}" width="${cell}" height="${cell}" fill="${K.ink}"/>` : "",
+      .map((row, r) =>
+        moving(
+          "drw",
+          [...row]
+            .map((bit, c) =>
+              bit === "1" ? `<rect x="${x + cell * (3 + c)}" y="${y + cell * (3 + r)}" width="${cell}" height="${cell}" fill="${K.ink}"/>` : "",
+            )
+            .join(""),
+          { delay: r * 0.12 },
         ),
       )
       .join("");
@@ -319,24 +418,49 @@ ${cv.text("bold", "신입 부원 모집 중", x + 120, y + 188, 19, K.violetDeep
         if ((r + c) % 2 === 0) squares.push(`<rect x="${x + 6 + c * 12}" y="${y + r * 12}" width="12" height="12" fill="${fill}"/>`);
       }
     }
-    return `<rect x="${x}" y="${y}" width="5" height="64" rx="2.5" fill="${fill}"/><rect x="${x + 6}" y="${y}" width="48" height="36" fill="none" stroke="${fill}" stroke-width="3"/>${squares.join("")}`;
+    return `<rect x="${x}" y="${y}" width="5" height="64" rx="2.5" fill="${fill}"/>${moving(
+      "flutter",
+      `<rect x="${x + 6}" y="${y}" width="48" height="36" fill="none" stroke="${fill}" stroke-width="3"/>${squares.join("")}`,
+    )}`;
   },
 
+  // A one-pixel game on the screen: a block hopping on a floor.
   handheld(x, y, fill, screen) {
-    return `<rect x="${x}" y="${y}" width="56" height="66" rx="10" fill="${fill}"/><rect x="${x + 8}" y="${y + 8}" width="40" height="26" rx="4" fill="${screen}"/><path d="M${x + 14} ${y + 50}h14M${x + 21} ${y + 43}v14" stroke="${screen}" stroke-width="4" stroke-linecap="round"/><circle cx="${x + 42}" cy="${y + 50}" r="5" fill="${screen}"/>`;
+    return `<rect x="${x}" y="${y}" width="56" height="66" rx="10" fill="${fill}"/><rect x="${x + 8}" y="${y + 8}" width="40" height="26" rx="4" fill="${screen}"/><path d="M${x + 13} ${y + 29}h30" stroke="${fill}" stroke-width="2" stroke-linecap="round"/>${moving(
+      "jump",
+      `<rect x="${x + 17}" y="${y + 20}" width="8" height="8" rx="1.5" fill="${fill}"/>`,
+    )}<path d="M${x + 14} ${y + 50}h14M${x + 21} ${y + 43}v14" stroke="${screen}" stroke-width="4" stroke-linecap="round"/><circle cx="${x + 42}" cy="${y + 50}" r="5" fill="${screen}"/>`;
   },
 
   bow(x, y, fill) {
-    return `<path d="M${x + 10} ${y}a40 40 0 0 1 0 64" stroke="${fill}" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M${x + 10} ${y}v64" stroke="${fill}" stroke-width="2"/><path d="M${x - 8} ${y + 32}h56" stroke="${fill}" stroke-width="4" stroke-linecap="round"/><path d="M${x + 48} ${y + 24}l10 8l-10 8z" fill="${fill}"/>`;
+    return `<path d="M${x + 10} ${y}a40 40 0 0 1 0 64" stroke="${fill}" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M${x + 10} ${y}v64" stroke="${fill}" stroke-width="2"/>${moving(
+      "shoot",
+      `<path d="M${x - 8} ${y + 32}h56" stroke="${fill}" stroke-width="4" stroke-linecap="round"/><path d="M${x + 48} ${y + 24}l10 8l-10 8z" fill="${fill}"/>`,
+    )}`;
   },
 
   clock(x, y, fill, face) {
-    return `<circle cx="${x + 32}" cy="${y + 36}" r="27" fill="${fill}"/><circle cx="${x + 32}" cy="${y + 36}" r="20" fill="${face}"/><path d="M${x + 32} ${y + 36}v-12M${x + 32} ${y + 36}h9" stroke="${fill}" stroke-width="4" stroke-linecap="round"/><circle cx="${x + 10}" cy="${y + 8}" r="9" fill="${fill}"/><circle cx="${x + 54}" cy="${y + 8}" r="9" fill="${fill}"/>`;
+    return moving(
+      "ring",
+      `<circle cx="${x + 32}" cy="${y + 36}" r="27" fill="${fill}"/><circle cx="${x + 32}" cy="${y + 36}" r="20" fill="${face}"/><path d="M${x + 32} ${y + 36}v-12M${x + 32} ${y + 36}h9" stroke="${fill}" stroke-width="4" stroke-linecap="round"/><circle cx="${x + 10}" cy="${y + 8}" r="9" fill="${fill}"/><circle cx="${x + 54}" cy="${y + 8}" r="9" fill="${fill}"/>`,
+    );
   },
 
+  // Negative delays start each bar mid-cycle so they never move together.
   bars(x, y, fill) {
+    const timing = [
+      [1.6, -0.4],
+      [2.1, -1.1],
+      [1.3, -0.2],
+      [1.9, -0.8],
+    ];
     return [30, 52, 20, 64]
-      .map((h, i) => `<rect x="${x + i * 15}" y="${y + 64 - h}" width="11" height="${h}" rx="3" fill="${fill}"/>`)
+      .map((h, i) =>
+        moving("eq", `<rect x="${x + i * 15}" y="${y + 64 - h}" width="11" height="${h}" rx="3" fill="${fill}"/>`, {
+          duration: timing[i][0],
+          delay: timing[i][1],
+        }),
+      )
       .join("");
   },
 
@@ -352,17 +476,18 @@ ${cv.text("bold", "신입 부원 모집 중", x + 120, y + 188, 19, K.violetDeep
 // ---------------------------------------------------------------- hero
 
 function heroName(cv) {
-  const body = `${cv.reserve([636, 58, 98, 106])}${art.sparkle(700, 92, 34, K.sun)}
-${art.sparkle(650, 150, 14, K.violetSoft)}
+  // The sparkles wait until the name has landed.
+  const body = `${cv.reserve([636, 58, 98, 106])}${moving("twinkle", art.sparkle(700, 92, 34, K.sun), { delay: 1.1 })}
+${moving("twinkle", art.sparkle(650, 150, 14, K.violetSoft), { delay: 1.9 })}
 ${cv.text("bold", "안녕하세요, 저는", 62, 102, 30, K.violetSoft)}
 ${cv.text("display", "최준혁", 56, 282, 176, K.white, { rise: 0.15 })}
 ${cv.lines("body", ["떠오른 아이디어를 끝까지 만들어서", "누구나 바로 써 볼 수 있게 내놓는 걸 좋아해요."], 62, 350, 26, 40, K.violetSoft)}`;
-  return shell(cv, { label: "안녕하세요, 저는 최준혁입니다", bg: K.violet, body, motion: true });
+  return shell(cv, { label: "안녕하세요, 저는 최준혁입니다", bg: K.violet, body });
 }
 
 function heroComs(cv) {
   const body = `${cv.pill("2026년 2학기", 44, 44, { bg: K.violet, fg: K.white })}
-${cv.reserve([278, 40, 88, 70])}${art.crown(282, 46, K.sun)}
+${cv.reserve([278, 40, 88, 70])}${moving("bob", art.crown(282, 46, K.sun), { delay: 0.8 })}
 ${cv.text("display", "COM's", 44, 232, 82, K.violetSoft)}
 ${cv.text("display", "회장", 44, 334, 104, K.white)}
 ${cv.lines("body", ["광운대학교 중앙", "컴퓨터 학술동아리"], 46, 378, 20, 28, K.inkText)}`;
@@ -376,7 +501,8 @@ ${cv.text("display", "26학번", 42, 172, 70, K.violet)}`;
 }
 
 function heroPlay(cv) {
-  const body = `${cv.reserve([58, 58, 104, 104])}<circle cx="110" cy="110" r="52" fill="${K.sunDeep}"/>
+  const body = `${cv.reserve([58, 58, 104, 104])}${moving("ping", `<circle cx="110" cy="110" r="52" fill="none" stroke="${K.sunDeep}" stroke-width="6"/>`)}
+<circle cx="110" cy="110" r="52" fill="${K.sunDeep}"/>
 <path d="M96 84L136 110L96 136Z" fill="${K.sun}"/>
 ${cv.text("display", "설치 없이 바로 플레이", 192, 112, 50, K.sunDeep)}
 ${cv.text("body", "브라우저에서 열리는 프로젝트가 아래에 있어요", 194, 156, 22, K.sunDeep)}`;
@@ -544,7 +670,8 @@ export const LAB = [
     title: "SIGILWEAVER",
     desc: ["카메라 앞에서 손으로", "인장을 맺는 로그라이트"],
     tech: "Phaser 3  /  MediaPipe",
-    art: (x, y) => `${art.sparkle(x + 38, y + 30, 28, K.violetDeep)}${art.sparkle(x + 10, y + 54, 10, K.violet)}`,
+    art: (x, y) =>
+      `${moving("twinkle", art.sparkle(x + 38, y + 30, 28, K.violetDeep), { delay: 0.5, duration: 4.4 })}${moving("twinkle", art.sparkle(x + 10, y + 54, 10, K.violet), { delay: 2.3, duration: 4.4 })}`,
   },
   {
     file: "lab-pocket-console",

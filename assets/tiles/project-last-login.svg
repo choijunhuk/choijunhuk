@@ -1,5 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440" role="img" aria-label="마지막 로그인: 고인의 기기와 계정에 남은 기록을 조사하고 찾아낸 진실을 누구에게 건넬지 정하는 게임">
 <title>마지막 로그인: 고인의 기기와 계정에 남은 기록을 조사하고 찾아낸 진실을 누구에게 건넬지 정하는 게임</title>
+<style>
+@keyframes type { 0%, 6% { opacity: 0; } 8%, 80% { opacity: 1; } 82%, 100% { opacity: 0; } }
+.type { animation: type 5s linear infinite both; }
+@keyframes blink { 50% { opacity: 0; } }
+.blink { animation: blink 1s steps(1, end) infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.spin { transform-box: fill-box; transform-origin: center; animation: spin 18s linear infinite; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
 <defs>
 <clipPath id="frame"><rect x="10" y="10" width="780" height="420" rx="36"/></clipPath>
 <path id="bold-d50c" d="M113 813H804V713H113ZM120 596H796V496H120ZM231 774H364V532H231ZM553 774H686V532H553ZM40 449H878V345H40ZM136 294H776V63H269V-23H137V152H645V199H136ZM137 14H801V-83H137Z"/>
@@ -76,15 +85,12 @@
 <circle cx="100" cy="54" r="14" fill="#FFC9D8"/>
 <path d="M74 92a26 22 0 0 1 52 0z" fill="#FFC9D8"/>
 <rect x="26" y="122" width="148" height="38" rx="19" fill="#7C1F3E"/>
-<circle cx="52" cy="141" r="5.5" fill="#FFC9D8"/><circle cx="74" cy="141" r="5.5" fill="#FFC9D8"/><circle cx="96" cy="141" r="5.5" fill="#FFC9D8"/><circle cx="118" cy="141" r="5.5" fill="#FFC9D8"/>
-<rect x="136" y="129" width="3" height="24" rx="1.5" fill="#FFFFFF"/>
+<g class="type"><circle cx="52" cy="141" r="5.5" fill="#FFC9D8"/></g><g class="type" style="animation-delay:0.3s"><circle cx="74" cy="141" r="5.5" fill="#FFC9D8"/></g><g class="type" style="animation-delay:0.6s"><circle cx="96" cy="141" r="5.5" fill="#FFC9D8"/></g><g class="type" style="animation-delay:0.9s"><circle cx="118" cy="141" r="5.5" fill="#FFC9D8"/></g>
+<g class="blink"><rect x="136" y="129" width="3" height="24" rx="1.5" fill="#FFFFFF"/></g>
 <rect x="26" y="174" width="148" height="40" rx="20" fill="#FFC9D8"/>
 </g>
 <g fill="#4E0F25" transform="translate(622.54 327) scale(0.01700 -0.01700)"><use href="#bold-b85c" x="0"/><use href="#bold-adf8" x="920"/><use href="#bold-c778" x="1840"/></g>
-<g transform="translate(732 140)">
-<ellipse cx="0" cy="-11" rx="6" ry="11" fill="#FFFFFF" transform="rotate(0)"/><ellipse cx="0" cy="-11" rx="6" ry="11" fill="#FFFFFF" transform="rotate(60)"/><ellipse cx="0" cy="-11" rx="6" ry="11" fill="#FFFFFF" transform="rotate(120)"/><ellipse cx="0" cy="-11" rx="6" ry="11" fill="#FFFFFF" transform="rotate(180)"/><ellipse cx="0" cy="-11" rx="6" ry="11" fill="#FFFFFF" transform="rotate(240)"/><ellipse cx="0" cy="-11" rx="6" ry="11" fill="#FFFFFF" transform="rotate(300)"/>
-<circle r="6" fill="#FFC53D"/>
-</g>
+<g transform="translate(732 140)"><g class="spin"><ellipse cx="0" cy="-11" rx="6" ry="11" fill="#FFFFFF" transform="rotate(0)"/><ellipse cx="0" cy="-11" rx="6" ry="11" fill="#FFFFFF" transform="rotate(60)"/><ellipse cx="0" cy="-11" rx="6" ry="11" fill="#FFFFFF" transform="rotate(120)"/><ellipse cx="0" cy="-11" rx="6" ry="11" fill="#FFFFFF" transform="rotate(180)"/><ellipse cx="0" cy="-11" rx="6" ry="11" fill="#FFFFFF" transform="rotate(240)"/><ellipse cx="0" cy="-11" rx="6" ry="11" fill="#FFFFFF" transform="rotate(300)"/><circle r="6" fill="#FFC53D"/></g></g>
 <g fill="#FFFFFF" transform="translate(57 200) scale(0.08000 -0.08000)"><use href="#display-b9c8" x="0"/><use href="#display-c9c0" x="838"/><use href="#display-b9c9" x="1658"/><use href="#display-b85c" x="2795"/><use href="#display-adf8" x="3635"/><use href="#display-c778" x="4475"/></g>
 <g fill="#FFC9D8" transform="translate(60 262) scale(0.02300 -0.02300)"><use href="#body-ace0" x="0"/><use href="#body-c778" x="920"/><use href="#body-c758" x="1840"/><use href="#body-ae30" x="2985"/><use href="#body-ae30" x="3905"/><use href="#body-c640" x="4825"/><use href="#body-acc4" x="5970"/><use href="#body-c815" x="6890"/><use href="#body-c5d0" x="7810"/><use href="#body-b0a8" x="8955"/><use href="#body-c740" x="9875"/><use href="#body-ae30" x="11020"/><use href="#body-b85d" x="11940"/><use href="#body-c744" x="12860"/><use href="#body-c870" x="14005"/><use href="#body-c0ac" x="14925"/><use href="#body-d558" x="15845"/><use href="#body-ace0" x="16765"/></g>
 <g fill="#FFC9D8" transform="translate(60 300) scale(0.02300 -0.02300)"><use href="#body-cc3e" x="0"/><use href="#body-c544" x="920"/><use href="#body-b0b8" x="1840"/><use href="#body-c9c4" x="2985"/><use href="#body-c2e4" x="3905"/><use href="#body-c744" x="4825"/><use href="#body-b204" x="5970"/><use href="#body-ad6c" x="6890"/><use href="#body-c5d0" x="7810"/><use href="#body-ac8c" x="8730"/><use href="#body-ac74" x="9875"/><use href="#body-b12c" x="10795"/><use href="#body-c9c0" x="11715"/><use href="#body-c815" x="12860"/><use href="#body-d558" x="13780"/><use href="#body-b294" x="14700"/><use href="#body-ac8c" x="15845"/><use href="#body-c784" x="16765"/></g>

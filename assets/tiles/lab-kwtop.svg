@@ -1,5 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240" role="img" aria-label="kwtop: GPU까지 보여 주는 터미널 시스템 모니터">
 <title>kwtop: GPU까지 보여 주는 터미널 시스템 모니터</title>
+<style>
+@keyframes eq { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(0.5); } }
+.eq { transform-box: fill-box; transform-origin: center bottom; animation: eq 1.8s ease-in-out infinite both; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
 <defs>
 <clipPath id="frame"><rect x="10" y="10" width="380" height="220" rx="30"/></clipPath>
 <path id="display-6b" d="M660 0 515 314 654 600H395L308 402H300V798L60 780V0H300V238H308L401 0Z"/>
@@ -35,7 +40,7 @@
 </defs>
 <g clip-path="url(#frame)">
 <rect x="10" y="10" width="380" height="220" fill="#C9F5E2"/>
-<rect x="305" y="181" width="11" height="30" rx="3" fill="#04331F"/><rect x="320" y="159" width="11" height="52" rx="3" fill="#04331F"/><rect x="335" y="191" width="11" height="20" rx="3" fill="#04331F"/><rect x="350" y="147" width="11" height="64" rx="3" fill="#04331F"/>
+<g class="eq" style="animation-delay:-0.4s;animation-duration:1.6s"><rect x="305" y="181" width="11" height="30" rx="3" fill="#04331F"/></g><g class="eq" style="animation-delay:-1.1s;animation-duration:2.1s"><rect x="320" y="159" width="11" height="52" rx="3" fill="#04331F"/></g><g class="eq" style="animation-delay:-0.2s;animation-duration:1.3s"><rect x="335" y="191" width="11" height="20" rx="3" fill="#04331F"/></g><g class="eq" style="animation-delay:-0.8s;animation-duration:1.9s"><rect x="350" y="147" width="11" height="64" rx="3" fill="#04331F"/></g>
 <g fill="#04331F" transform="translate(40 100) scale(0.03600 -0.03600)"><use href="#display-6b" x="0"/><use href="#display-77" x="672"/><use href="#display-74" x="1632"/><use href="#display-6f" x="2069"/><use href="#display-70" x="2777"/></g>
 <g fill="#04331F" transform="translate(42 146) scale(0.01900 -0.01900)"><use href="#body-47" x="0"/><use href="#body-50" x="701"/><use href="#body-55" x="1349"/><use href="#body-ae4c" x="2082"/><use href="#body-c9c0" x="3002"/><use href="#body-bcf4" x="4147"/><use href="#body-c5ec" x="5067"/><use href="#body-c8fc" x="6212"/><use href="#body-b294" x="7132"/></g>
 <g fill="#04331F" transform="translate(42 175) scale(0.01900 -0.01900)"><use href="#body-d130" x="0"/><use href="#body-bbf8" x="920"/><use href="#body-b110" x="1840"/><use href="#body-c2dc" x="2985"/><use href="#body-c2a4" x="3905"/><use href="#body-d15c" x="4825"/><use href="#body-baa8" x="5970"/><use href="#body-b2c8" x="6890"/><use href="#body-d130" x="7810"/></g>

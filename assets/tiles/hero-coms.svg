@@ -1,5 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="440" viewBox="0 0 400 440" role="img" aria-label="2026년 2학기 광운대학교 중앙 컴퓨터 학술동아리 COM&apos;s 회장">
 <title>2026년 2학기 광운대학교 중앙 컴퓨터 학술동아리 COM&apos;s 회장</title>
+<style>
+@keyframes bob { 0%, 55%, 100% { transform: translateY(0) rotate(0deg); } 66% { transform: translateY(-10px) rotate(-6deg); } 78% { transform: translateY(0) rotate(4deg); } 86% { transform: translateY(-3px) rotate(0deg); } 92% { transform: translateY(0) rotate(0deg); } }
+.bob { transform-box: fill-box; transform-origin: center bottom; animation: bob 4.4s ease-in-out infinite both; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
 <defs>
 <clipPath id="frame"><rect x="10" y="10" width="380" height="420" rx="36"/></clipPath>
 <path id="bold-32" d="M43 0V85Q144 175 215 252Q287 329 325 395Q363 462 363 519Q363 555 350 582Q337 609 313 624Q288 638 252 638Q212 638 178 616Q145 593 117 562L35 641Q87 697 141 725Q196 754 271 754Q341 754 394 726Q446 697 475 646Q504 595 504 526Q504 459 471 390Q437 320 381 251Q325 182 257 115Q286 119 319 122Q353 124 379 124H539V0Z"/>
@@ -34,8 +39,8 @@
 <rect x="10" y="10" width="380" height="420" fill="#1C1A2E"/>
 <rect x="44" y="44" width="140.87" height="38" rx="19" fill="#5B3CF5"/>
 <g fill="#FFFFFF" transform="translate(61 69.48) scale(0.01800 -0.01800)"><use href="#bold-32" x="0"/><use href="#bold-30" x="590"/><use href="#bold-32" x="1180"/><use href="#bold-36" x="1770"/><use href="#bold-b144" x="2360"/><use href="#bold-32" x="3507"/><use href="#bold-d559" x="4097"/><use href="#bold-ae30" x="5017"/></g>
-<path d="M282 90L278 46L304 68L322 40L340 68L366 46L362 90Z" fill="#FFC53D"/>
-<rect x="282" y="98" width="80" height="12" rx="6" fill="#FFC53D"/>
+<g class="bob" style="animation-delay:0.8s"><path d="M282 90L278 46L304 68L322 40L340 68L366 46L362 90Z" fill="#FFC53D"/>
+<rect x="282" y="98" width="80" height="12" rx="6" fill="#FFC53D"/></g>
 <g fill="#D8D0FF" transform="translate(44 232) scale(0.08200 -0.08200)"><use href="#display-43" x="0"/><use href="#display-4f" x="600"/><use href="#display-4d" x="1356"/><use href="#display-27" x="2329"/><use href="#display-73" x="2589"/></g>
 <g fill="#FFFFFF" transform="translate(44 334) scale(0.10400 -0.10400)"><use href="#display-d68c" x="0"/><use href="#display-c7a5" x="820"/></g>
 <g fill="#CFCBE6" transform="translate(46 378) scale(0.02000 -0.02000)"><use href="#body-ad11" x="0"/><use href="#body-c6b4" x="920"/><use href="#body-b300" x="1840"/><use href="#body-d559" x="2760"/><use href="#body-ad50" x="3680"/><use href="#body-c911" x="4825"/><use href="#body-c559" x="5745"/></g>

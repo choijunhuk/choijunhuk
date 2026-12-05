@@ -1,5 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240" role="img" aria-label="Rusty Alarm: Compose 화면 아래 Rust로 짠 알람 로직">
 <title>Rusty Alarm: Compose 화면 아래 Rust로 짠 알람 로직</title>
+<style>
+@keyframes ring { 0%, 64%, 100% { transform: rotate(0deg); } 67% { transform: rotate(-12deg); } 70% { transform: rotate(12deg); } 73% { transform: rotate(-10deg); } 76% { transform: rotate(10deg); } 79% { transform: rotate(-5deg); } 82% { transform: rotate(0deg); } }
+.ring { transform-box: fill-box; transform-origin: center; animation: ring 4s linear infinite both; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
 <defs>
 <clipPath id="frame"><rect x="10" y="10" width="380" height="220" rx="30"/></clipPath>
 <path id="display-52" d="M584 250 714 0H450L352 223H300V0H60V750H438Q696 750 696 487Q696 307 584 250ZM355 558H300V408H355Q399 408 418 417Q438 426 438 458V508Q438 540 418 549Q399 558 355 558Z"/>
@@ -43,7 +48,7 @@
 </defs>
 <g clip-path="url(#frame)">
 <rect x="10" y="10" width="380" height="220" fill="#FFD9C2"/>
-<circle cx="333" cy="184" r="27" fill="#5C2A0E"/><circle cx="333" cy="184" r="20" fill="#FFD9C2"/><path d="M333 184v-12M333 184h9" stroke="#5C2A0E" stroke-width="4" stroke-linecap="round"/><circle cx="311" cy="156" r="9" fill="#5C2A0E"/><circle cx="355" cy="156" r="9" fill="#5C2A0E"/>
+<g class="ring"><circle cx="333" cy="184" r="27" fill="#5C2A0E"/><circle cx="333" cy="184" r="20" fill="#FFD9C2"/><path d="M333 184v-12M333 184h9" stroke="#5C2A0E" stroke-width="4" stroke-linecap="round"/><circle cx="311" cy="156" r="9" fill="#5C2A0E"/><circle cx="355" cy="156" r="9" fill="#5C2A0E"/></g>
 <g fill="#5C2A0E" transform="translate(40 100) scale(0.03600 -0.03600)"><use href="#display-52" x="0"/><use href="#display-75" x="738"/><use href="#display-73" x="1446"/><use href="#display-74" x="2077"/><use href="#display-79" x="2514"/><use href="#display-41" x="3438"/><use href="#display-6c" x="4169"/><use href="#display-61" x="4540"/><use href="#display-72" x="5220"/><use href="#display-6d" x="5670"/></g>
 <g fill="#5C2A0E" transform="translate(42 146) scale(0.01900 -0.01900)"><use href="#body-43" x="0"/><use href="#body-6f" x="646"/><use href="#body-6d" x="1261"/><use href="#body-70" x="2204"/><use href="#body-6f" x="2834"/><use href="#body-73" x="3449"/><use href="#body-65" x="3929"/><use href="#body-d654" x="4720"/><use href="#body-ba74" x="5640"/><use href="#body-c544" x="6785"/><use href="#body-b798" x="7705"/></g>
 <g fill="#5C2A0E" transform="translate(42 175) scale(0.01900 -0.01900)"><use href="#body-52" x="0"/><use href="#body-75" x="656"/><use href="#body-73" x="1276"/><use href="#body-74" x="1756"/><use href="#body-b85c" x="2152"/><use href="#body-c9e0" x="3297"/><use href="#body-c54c" x="4442"/><use href="#body-b78c" x="5362"/><use href="#body-b85c" x="6507"/><use href="#body-c9c1" x="7427"/></g>

@@ -1,5 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="220" viewBox="0 0 800 220" role="img" aria-label="설치 없이 바로 플레이할 수 있는 프로젝트가 아래에 있어요">
 <title>설치 없이 바로 플레이할 수 있는 프로젝트가 아래에 있어요</title>
+<style>
+@keyframes ping { 0% { opacity: 0.6; transform: scale(1); } 60%, 100% { opacity: 0; transform: scale(1.45); } }
+.ping { opacity: 0; transform-box: fill-box; transform-origin: center; animation: ping 2.6s cubic-bezier(0.2, 0.6, 0.3, 1) infinite both; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
 <defs>
 <clipPath id="frame"><rect x="10" y="10" width="780" height="200" rx="32"/></clipPath>
 <path id="display-c124" d="M279 489Q240 455 188 438Q137 420 80 420L40 540Q101 540 143 584Q185 629 185 717V760H372V717Q372 629 414 584Q456 540 517 540L477 420Q420 420 368 438Q317 455 279 489ZM573 420V570H452V690H573V760H760V420ZM268 110H770V0H80V250H573V280H80V390H760V140H268Z"/>
@@ -32,6 +37,7 @@
 </defs>
 <g clip-path="url(#frame)">
 <rect x="10" y="10" width="780" height="200" fill="#FFC53D"/>
+<g class="ping"><circle cx="110" cy="110" r="52" fill="none" stroke="#3D2400" stroke-width="6"/></g>
 <circle cx="110" cy="110" r="52" fill="#3D2400"/>
 <path d="M96 84L136 110L96 136Z" fill="#FFC53D"/>
 <g fill="#3D2400" transform="translate(192 112) scale(0.05000 -0.05000)"><use href="#display-c124" x="0"/><use href="#display-ce58" x="830"/><use href="#display-c5c6" x="1950"/><use href="#display-c774" x="2810"/><use href="#display-bc14" x="3932"/><use href="#display-b85c" x="4767"/><use href="#display-d50c" x="5907"/><use href="#display-b808" x="6749"/><use href="#display-c774" x="7629"/></g>

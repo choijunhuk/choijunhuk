@@ -1,5 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240" role="img" aria-label="History Heroes: 역사 인물이 영웅이 되는 모바일 로그라이크">
 <title>History Heroes: 역사 인물이 영웅이 되는 모바일 로그라이크</title>
+<style>
+@keyframes shoot { 0%, 50% { opacity: 1; transform: translateX(0); } 60% { opacity: 1; transform: translateX(-8px); } 68% { opacity: 0; transform: translateX(48px); } 70% { opacity: 0; transform: translateX(0); } 82%, 100% { opacity: 1; transform: translateX(0); } }
+.shoot { animation: shoot 3.6s ease-in infinite both; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
 <defs>
 <clipPath id="frame"><rect x="10" y="10" width="380" height="220" rx="30"/></clipPath>
 <path id="display-48" d="M720 0V750H480V485H300V750H60V0H300V265H480V0Z"/>
@@ -38,7 +43,7 @@
 </defs>
 <g clip-path="url(#frame)">
 <rect x="10" y="10" width="380" height="220" fill="#FFD3DF"/>
-<path d="M318 147a40 40 0 0 1 0 64" stroke="#5A1029" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M318 147v64" stroke="#5A1029" stroke-width="2"/><path d="M300 179h56" stroke="#5A1029" stroke-width="4" stroke-linecap="round"/><path d="M356 171l10 8l-10 8z" fill="#5A1029"/>
+<path d="M318 147a40 40 0 0 1 0 64" stroke="#5A1029" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M318 147v64" stroke="#5A1029" stroke-width="2"/><g class="shoot"><path d="M300 179h56" stroke="#5A1029" stroke-width="4" stroke-linecap="round"/><path d="M356 171l10 8l-10 8z" fill="#5A1029"/></g>
 <g fill="#5A1029" transform="translate(40 100) scale(0.03600 -0.03600)"><use href="#display-48" x="0"/><use href="#display-69" x="780"/><use href="#display-73" x="1140"/><use href="#display-74" x="1771"/><use href="#display-6f" x="2208"/><use href="#display-72" x="2916"/><use href="#display-79" x="3366"/><use href="#display-48" x="4290"/><use href="#display-65" x="5070"/><use href="#display-72" x="5748"/><use href="#display-6f" x="6198"/><use href="#display-65" x="6906"/><use href="#display-73" x="7584"/></g>
 <g fill="#5A1029" transform="translate(42 146) scale(0.01900 -0.01900)"><use href="#body-c5ed" x="0"/><use href="#body-c0ac" x="920"/><use href="#body-c778" x="2065"/><use href="#body-bb3c" x="2985"/><use href="#body-c774" x="3905"/><use href="#body-c601" x="5050"/><use href="#body-c6c5" x="5970"/><use href="#body-c774" x="6890"/><use href="#body-b418" x="8035"/><use href="#body-b294" x="8955"/></g>
 <g fill="#5A1029" transform="translate(42 175) scale(0.01900 -0.01900)"><use href="#body-baa8" x="0"/><use href="#body-bc14" x="920"/><use href="#body-c77c" x="1840"/><use href="#body-b85c" x="2985"/><use href="#body-adf8" x="3905"/><use href="#body-b77c" x="4825"/><use href="#body-c774" x="5745"/><use href="#body-d06c" x="6665"/></g>

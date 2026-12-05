@@ -1,5 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="440" viewBox="0 0 400 440" role="img" aria-label="PhoneMote: 폰을 휘두르면 화면 속에서 테니스, 볼링, 활쏘기가 돼요">
 <title>PhoneMote: 폰을 휘두르면 화면 속에서 테니스, 볼링, 활쏘기가 돼요</title>
+<style>
+@keyframes swing { 0%, 50%, 100% { transform: rotate(0deg); } 60% { transform: rotate(-14deg); } 70% { transform: rotate(12deg); } 80% { transform: rotate(-4deg); } 88% { transform: rotate(0deg); } }
+.swing { transform-box: fill-box; transform-origin: 50% 85%; animation: swing 3.8s ease-in-out infinite both; }
+@keyframes signal { 0%, 58%, 100% { opacity: 1; } 66% { opacity: 0.15; } 74% { opacity: 1; } }
+.signal { animation: signal 3.8s ease-in-out infinite both; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
 <defs>
 <clipPath id="frame"><rect x="10" y="10" width="380" height="420" rx="36"/></clipPath>
 <path id="bold-d50c" d="M113 813H804V713H113ZM120 596H796V496H120ZM231 774H364V532H231ZM553 774H686V532H553ZM40 449H878V345H40ZM136 294H776V63H269V-23H137V152H645V199H136ZM137 14H801V-83H137Z"/>
@@ -52,13 +59,13 @@
 <rect x="10" y="10" width="380" height="420" fill="#1D74DB"/>
 <rect x="46" y="40" width="120.89" height="38" rx="19" fill="#D7EBFF"/>
 <g fill="#06305E" transform="translate(63 65.48) scale(0.01800 -0.01800)"><use href="#bold-d50c" x="0"/><use href="#bold-b808" x="920"/><use href="#bold-c774" x="1840"/><use href="#bold-ac00" x="2987"/><use href="#bold-b2a5" x="3907"/></g>
-<g transform="translate(270 104) rotate(-16)">
+<g class="swing"><g transform="translate(270 104) rotate(-16)">
 <rect x="-34" y="-62" width="68" height="124" rx="16" fill="#FFFFFF"/>
 <rect x="-26" y="-50" width="52" height="90" rx="8" fill="#06305E"/>
 <circle cx="0" cy="-5" r="12" fill="#FFC53D"/>
 <rect x="-10" y="49" width="20" height="5" rx="2.5" fill="#06305E"/>
-</g>
-<path d="M322 70a34 34 0 0 1 0 68" stroke="#D7EBFF" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M342 70a34 34 0 0 1 0 68" stroke="#D7EBFF" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M218 70a-34 34 0 0 0 0 68" stroke="#D7EBFF" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M198 70a-34 34 0 0 0 0 68" stroke="#D7EBFF" stroke-width="7" stroke-linecap="round" fill="none"/>
+</g></g>
+<g class="signal"><path d="M322 70a34 34 0 0 1 0 68" stroke="#D7EBFF" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M218 70a-34 34 0 0 0 0 68" stroke="#D7EBFF" stroke-width="7" stroke-linecap="round" fill="none"/></g><g class="signal" style="animation-delay:0.1s"><path d="M342 70a34 34 0 0 1 0 68" stroke="#D7EBFF" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M198 70a-34 34 0 0 0 0 68" stroke="#D7EBFF" stroke-width="7" stroke-linecap="round" fill="none"/></g>
 <g fill="#FFFFFF" transform="translate(43 214) scale(0.04600 -0.04600)"><use href="#display-50" x="0"/><use href="#display-68" x="708"/><use href="#display-6f" x="1422"/><use href="#display-6e" x="2130"/><use href="#display-65" x="2844"/><use href="#display-4d" x="3522"/><use href="#display-6f" x="4495"/><use href="#display-74" x="5203"/><use href="#display-65" x="5640"/></g>
 <g fill="#FFFFFF" transform="translate(46 264) scale(0.02100 -0.02100)"><use href="#body-d3f0" x="0"/><use href="#body-c744" x="920"/><use href="#body-d718" x="2065"/><use href="#body-b450" x="2985"/><use href="#body-b974" x="3905"/><use href="#body-ba74" x="4825"/><use href="#body-d654" x="5970"/><use href="#body-ba74" x="6890"/><use href="#body-c18d" x="8035"/><use href="#body-c5d0" x="8955"/><use href="#body-c11c" x="9875"/></g>
 <g fill="#FFFFFF" transform="translate(46 297) scale(0.02100 -0.02100)"><use href="#body-d14c" x="0"/><use href="#body-b2c8" x="920"/><use href="#body-c2a4" x="1840"/><use href="#body-2c" x="2760"/><use href="#body-bcfc" x="3283"/><use href="#body-b9c1" x="4203"/><use href="#body-2c" x="5123"/><use href="#body-d65c" x="5646"/><use href="#body-c3d8" x="6566"/><use href="#body-ae30" x="7486"/><use href="#body-ac00" x="8406"/><use href="#body-b3fc" x="9551"/><use href="#body-c694" x="10471"/></g>

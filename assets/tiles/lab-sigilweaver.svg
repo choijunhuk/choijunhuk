@@ -1,5 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240" role="img" aria-label="SIGILWEAVER: 카메라 앞에서 손으로 인장을 맺는 로그라이트">
 <title>SIGILWEAVER: 카메라 앞에서 손으로 인장을 맺는 로그라이트</title>
+<style>
+@keyframes twinkle { 0%, 70% { transform: rotate(0deg) scale(1); } 82% { transform: rotate(45deg) scale(0.6); } 94%, 100% { transform: rotate(90deg) scale(1); } }
+.twinkle { transform-box: fill-box; transform-origin: center; animation: twinkle 3.6s ease-in-out infinite both; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
 <defs>
 <clipPath id="frame"><rect x="10" y="10" width="380" height="220" rx="30"/></clipPath>
 <path id="display-53" d="M30 13 64 211Q174 184 263 184Q308 184 342 186Q377 187 404 191V251L296 260Q223 267 174 284Q125 301 96 330Q66 360 54 402Q41 443 41 499Q41 576 57 628Q73 679 108 710Q143 742 198 755Q254 768 334 768Q493 768 622 738L592 546Q480 564 413 564Q346 564 299 558V499L385 491Q464 483 517 464Q570 446 602 416Q635 386 648 345Q662 304 662 251Q662 175 642 123Q622 71 594 44Q571 22 537 10Q503 -3 465 -9Q427 -15 388 -16Q350 -18 319 -18Q241 -18 169 -10Q97 -2 30 13Z"/>
@@ -43,7 +48,7 @@
 </defs>
 <g clip-path="url(#frame)">
 <rect x="10" y="10" width="380" height="220" fill="#D8D0FF"/>
-<path d="M338 148C342.48 171.52 342.48 171.52 366 176C342.48 180.48 342.48 180.48 338 204C333.52 180.48 333.52 180.48 310 176C333.52 171.52 333.52 171.52 338 148Z" fill="#25137A"/><path d="M310 190C311.6 198.4 311.6 198.4 320 200C311.6 201.6 311.6 201.6 310 210C308.4 201.6 308.4 201.6 300 200C308.4 198.4 308.4 198.4 310 190Z" fill="#5B3CF5"/>
+<g class="twinkle" style="animation-delay:0.5s;animation-duration:4.4s"><path d="M338 148C342.48 171.52 342.48 171.52 366 176C342.48 180.48 342.48 180.48 338 204C333.52 180.48 333.52 180.48 310 176C333.52 171.52 333.52 171.52 338 148Z" fill="#25137A"/></g><g class="twinkle" style="animation-delay:2.3s;animation-duration:4.4s"><path d="M310 190C311.6 198.4 311.6 198.4 320 200C311.6 201.6 311.6 201.6 310 210C308.4 201.6 308.4 201.6 300 200C308.4 198.4 308.4 198.4 310 190Z" fill="#5B3CF5"/></g>
 <g fill="#25137A" transform="translate(40 100) scale(0.03600 -0.03600)"><use href="#display-53" x="0"/><use href="#display-49" x="692"/><use href="#display-47" x="1052"/><use href="#display-49" x="1772"/><use href="#display-4c" x="2132"/><use href="#display-57" x="2678"/><use href="#display-45" x="3663"/><use href="#display-41" x="4299"/><use href="#display-56" x="5030"/><use href="#display-45" x="5752"/><use href="#display-52" x="6388"/></g>
 <g fill="#25137A" transform="translate(42 146) scale(0.01900 -0.01900)"><use href="#body-ce74" x="0"/><use href="#body-ba54" x="920"/><use href="#body-b77c" x="1840"/><use href="#body-c55e" x="2985"/><use href="#body-c5d0" x="3905"/><use href="#body-c11c" x="4825"/><use href="#body-c190" x="5970"/><use href="#body-c73c" x="6890"/><use href="#body-b85c" x="7810"/></g>
 <g fill="#25137A" transform="translate(42 175) scale(0.01900 -0.01900)"><use href="#body-c778" x="0"/><use href="#body-c7a5" x="920"/><use href="#body-c744" x="1840"/><use href="#body-b9fa" x="2985"/><use href="#body-b294" x="3905"/><use href="#body-b85c" x="5050"/><use href="#body-adf8" x="5970"/><use href="#body-b77c" x="6890"/><use href="#body-c774" x="7810"/><use href="#body-d2b8" x="8730"/></g>

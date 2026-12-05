@@ -1,5 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440" role="img" aria-label="COM&apos;s 웹사이트: 회장으로 운영하는 광운대 중앙 컴퓨터 학술동아리의 공지, 회원, 행사 플랫폼">
 <title>COM&apos;s 웹사이트: 회장으로 운영하는 광운대 중앙 컴퓨터 학술동아리의 공지, 회원, 행사 플랫폼</title>
+<style>
+@keyframes hop { 0%, 70%, 100% { transform: translateY(0); } 77% { transform: translateY(-12px); } 84% { transform: translateY(0); } 88% { transform: translateY(-3px); } 92% { transform: translateY(0); } }
+.hop { animation: hop 4.2s ease-in-out infinite both; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
 <defs>
 <clipPath id="frame"><rect x="10" y="10" width="780" height="420" rx="36"/></clipPath>
 <path id="bold-c0ac" d="M249 766H356V632Q356 546 341 465Q326 383 295 313Q263 243 215 188Q167 134 102 102L22 209Q81 236 123 281Q166 326 194 383Q222 440 235 503Q249 567 249 632ZM275 766H382V632Q382 569 394 508Q407 447 433 393Q460 338 500 295Q540 252 596 224L515 118Q453 150 408 203Q362 255 333 324Q304 392 290 470Q275 549 275 632ZM632 837H766V-89H632ZM737 481H900V371H737Z"/>
@@ -80,7 +85,7 @@
 <rect width="240" height="230" rx="26" fill="#FFFFFF"/>
 <circle cx="26" cy="26" r="7" fill="#FF6B6B"/><circle cx="48" cy="26" r="7" fill="#FFC53D"/><circle cx="70" cy="26" r="7" fill="#2EC58C"/>
 <rect x="0" y="50" width="240" height="3" fill="#ECE8FF"/>
-<circle cx="56" cy="104" r="30" fill="#5B3CF5"/><circle cx="56" cy="96" r="11" fill="#FFFFFF"/><path d="M38 124a18 15 0 0 1 36 0z" fill="#FFFFFF"/><circle cx="120" cy="104" r="30" fill="#1D74DB"/><circle cx="120" cy="96" r="11" fill="#FFFFFF"/><path d="M102 124a18 15 0 0 1 36 0z" fill="#FFFFFF"/><circle cx="184" cy="104" r="30" fill="#FFC53D"/><circle cx="184" cy="96" r="11" fill="#FFFFFF"/><path d="M166 124a18 15 0 0 1 36 0z" fill="#FFFFFF"/>
+<g class="hop"><circle cx="56" cy="104" r="30" fill="#5B3CF5"/><circle cx="56" cy="96" r="11" fill="#FFFFFF"/><path d="M38 124a18 15 0 0 1 36 0z" fill="#FFFFFF"/></g><g class="hop" style="animation-delay:0.14s"><circle cx="120" cy="104" r="30" fill="#1D74DB"/><circle cx="120" cy="96" r="11" fill="#FFFFFF"/><path d="M102 124a18 15 0 0 1 36 0z" fill="#FFFFFF"/></g><g class="hop" style="animation-delay:0.28s"><circle cx="184" cy="104" r="30" fill="#FFC53D"/><circle cx="184" cy="96" r="11" fill="#FFFFFF"/><path d="M166 124a18 15 0 0 1 36 0z" fill="#FFFFFF"/></g>
 <rect x="22" y="152" width="196" height="56" rx="16" fill="#D8D0FF"/>
 </g>
 <g fill="#25137A" transform="translate(576.35 358) scale(0.01900 -0.01900)"><use href="#bold-c2e0" x="0"/><use href="#bold-c785" x="920"/><use href="#bold-bd80" x="2067"/><use href="#bold-c6d0" x="2987"/><use href="#bold-baa8" x="4134"/><use href="#bold-c9d1" x="5054"/><use href="#bold-c911" x="6201"/></g>

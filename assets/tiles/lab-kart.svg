@@ -1,5 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240" role="img" aria-label="Kart Racer: 인터넷 멀티플레이까지 되는 3D 카트 레이싱">
 <title>Kart Racer: 인터넷 멀티플레이까지 되는 3D 카트 레이싱</title>
+<style>
+@keyframes flutter { 0%, 100% { transform: skewY(0deg) scaleX(1); } 30% { transform: skewY(-7deg) scaleX(0.94); } 70% { transform: skewY(4deg) scaleX(0.98); } }
+.flutter { transform-box: fill-box; transform-origin: left center; animation: flutter 1.9s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
 <defs>
 <clipPath id="frame"><rect x="10" y="10" width="380" height="220" rx="30"/></clipPath>
 <path id="display-4b" d="M305 326H300V0H60V750H300V444H305Q306 462 309 476Q312 491 317 502L434 750H694L514 382L700 0H440L317 269Q312 280 309 294Q306 308 305 326Z"/>
@@ -41,7 +46,7 @@
 </defs>
 <g clip-path="url(#frame)">
 <rect x="10" y="10" width="380" height="220" fill="#FFE7A8"/>
-<rect x="306" y="147" width="5" height="64" rx="2.5" fill="#3D2400"/><rect x="312" y="147" width="48" height="36" fill="none" stroke="#3D2400" stroke-width="3"/><rect x="312" y="147" width="12" height="12" fill="#3D2400"/><rect x="336" y="147" width="12" height="12" fill="#3D2400"/><rect x="324" y="159" width="12" height="12" fill="#3D2400"/><rect x="348" y="159" width="12" height="12" fill="#3D2400"/><rect x="312" y="171" width="12" height="12" fill="#3D2400"/><rect x="336" y="171" width="12" height="12" fill="#3D2400"/>
+<rect x="306" y="147" width="5" height="64" rx="2.5" fill="#3D2400"/><g class="flutter"><rect x="312" y="147" width="48" height="36" fill="none" stroke="#3D2400" stroke-width="3"/><rect x="312" y="147" width="12" height="12" fill="#3D2400"/><rect x="336" y="147" width="12" height="12" fill="#3D2400"/><rect x="324" y="159" width="12" height="12" fill="#3D2400"/><rect x="348" y="159" width="12" height="12" fill="#3D2400"/><rect x="312" y="171" width="12" height="12" fill="#3D2400"/><rect x="336" y="171" width="12" height="12" fill="#3D2400"/></g>
 <g fill="#3D2400" transform="translate(40 100) scale(0.03600 -0.03600)"><use href="#display-4b" x="0"/><use href="#display-61" x="712"/><use href="#display-72" x="1392"/><use href="#display-74" x="1842"/><use href="#display-52" x="2579"/><use href="#display-61" x="3317"/><use href="#display-63" x="3997"/><use href="#display-65" x="4548"/><use href="#display-72" x="5226"/></g>
 <g fill="#3D2400" transform="translate(42 146) scale(0.01900 -0.01900)"><use href="#body-c778" x="0"/><use href="#body-d130" x="920"/><use href="#body-b137" x="1840"/><use href="#body-ba40" x="2985"/><use href="#body-d2f0" x="3905"/><use href="#body-d50c" x="4825"/><use href="#body-b808" x="5745"/><use href="#body-c774" x="6665"/><use href="#body-ae4c" x="7585"/><use href="#body-c9c0" x="8505"/></g>
 <g fill="#3D2400" transform="translate(42 175) scale(0.01900 -0.01900)"><use href="#body-b418" x="0"/><use href="#body-b294" x="920"/><use href="#body-33" x="2065"/><use href="#body-44" x="2635"/><use href="#body-ce74" x="3559"/><use href="#body-d2b8" x="4479"/><use href="#body-b808" x="5624"/><use href="#body-c774" x="6544"/><use href="#body-c2f1" x="7464"/></g>

@@ -1,7 +1,17 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { ROWS, ROW_WIDTH, TILES, collectCharacters, escapeXml, glyphId, measure, renderTile } from "./generate-profile-tiles.mjs";
+import {
+  REDUCED_MOTION,
+  ROWS,
+  ROW_WIDTH,
+  TILES,
+  collectCharacters,
+  escapeXml,
+  glyphId,
+  measure,
+  renderTile,
+} from "./generate-profile-tiles.mjs";
 
 // Stand-in outlines: every character is a box, spaces are empty. Lets the
 // tests render every tile without Python, fonttools, or the fonts.
@@ -59,6 +69,23 @@ test("every tile renders a closed SVG that defines each glyph it uses", () => {
     for (const id of used) assert.ok(defined.has(id), `${tile.file} uses undefined glyph ${id}`);
     assert.doesNotMatch(svg, /<text/, `${tile.file} should outline its text`);
   }
+});
+
+test("animated tiles define every motion they use and stop under reduced motion", () => {
+  const glyphs = fakeGlyphs();
+  let animated = 0;
+  for (const tile of TILES) {
+    const { svg } = renderTile(tile, glyphs);
+    const classes = new Set([...svg.matchAll(/class="([^"]+)"/g)].flatMap((match) => match[1].split(" ")));
+    if (!classes.size) {
+      assert.doesNotMatch(svg, /<style>/, `${tile.file} has a style but nothing animated`);
+      continue;
+    }
+    animated += 1;
+    for (const name of classes) assert.match(svg, new RegExp(`\\.${name} \\{[^}]*animation:`), `${tile.file} has no rule for .${name}`);
+    assert.ok(svg.includes(REDUCED_MOTION), `${tile.file} keeps moving with reduced motion`);
+  }
+  assert.ok(animated >= 10, `only ${animated} tiles move`);
 });
 
 test("each README row fills exactly one row width", () => {
