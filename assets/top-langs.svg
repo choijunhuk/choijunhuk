@@ -5,12 +5,12 @@
   <text x="50" y="78" fill="#FFFFFF" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Arial, sans-serif" font-size="24" font-weight="800">많이 쓰는 언어</text>
   <text x="550" y="78" fill="#CFCBE6" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Arial, sans-serif" font-size="16" text-anchor="end">공개 저장소 기준</text>
   <g clip-path="url(#bar)">
-    <rect x="50.00" y="104" width="131.59" height="20" fill="#7DFFB3"/>
-    <rect x="181.59" y="104" width="108.63" height="20" fill="#F7DF1E"/>
-    <rect x="290.22" y="104" width="102.59" height="20" fill="#3178C6"/>
-    <rect x="392.81" y="104" width="69.97" height="20" fill="#7DFFB3"/>
-    <rect x="462.78" y="104" width="50.97" height="20" fill="#E34F26"/>
-    <rect x="513.74" y="104" width="36.26" height="20" fill="#A97BFF"/>
+    <rect x="50.00" y="104" width="131.54" height="20" fill="#7DFFB3"/>
+    <rect x="181.54" y="104" width="108.60" height="20" fill="#F7DF1E"/>
+    <rect x="290.14" y="104" width="102.71" height="20" fill="#3178C6"/>
+    <rect x="392.86" y="104" width="69.95" height="20" fill="#7DFFB3"/>
+    <rect x="462.80" y="104" width="50.95" height="20" fill="#E34F26"/>
+    <rect x="513.76" y="104" width="36.24" height="20" fill="#A97BFF"/>
   </g>
   <circle cx="57" cy="166" r="7" fill="#7DFFB3"/>
   <text x="74" y="172" fill="#FFFFFF" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Arial, sans-serif" font-size="18" font-weight="600">C#</text>
@@ -29,5 +29,5 @@
   <text x="280" y="252" fill="#CFCBE6" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Arial, sans-serif" font-size="16" text-anchor="end">10.2%</text>
   <circle cx="327" cy="246" r="7" fill="#A97BFF"/>
   <text x="344" y="252" fill="#FFFFFF" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Arial, sans-serif" font-size="18" font-weight="600">Kotlin</text>
-  <text x="550" y="252" fill="#CFCBE6" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Arial, sans-serif" font-size="16" text-anchor="end">7.3%</text>
+  <text x="550" y="252" fill="#CFCBE6" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Arial, sans-serif" font-size="16" text-anchor="end">7.2%</text>
 </svg>
