@@ -5,12 +5,12 @@
   <text x="50" y="78" fill="#FFFFFF" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Arial, sans-serif" font-size="24" font-weight="800">많이 쓰는 언어</text>
   <text x="550" y="78" fill="#CFCBE6" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Arial, sans-serif" font-size="16" text-anchor="end">공개 저장소 기준</text>
   <g clip-path="url(#bar)">
-    <rect x="50.00" y="104" width="128.08" height="20" fill="#7DFFB3"/>
-    <rect x="178.08" y="104" width="105.78" height="20" fill="#F7DF1E"/>
-    <rect x="283.87" y="104" width="101.88" height="20" fill="#3178C6"/>
-    <rect x="385.74" y="104" width="68.11" height="20" fill="#7DFFB3"/>
-    <rect x="453.85" y="104" width="49.61" height="20" fill="#E34F26"/>
-    <rect x="503.46" y="104" width="46.54" height="20" fill="#DEA584"/>
+    <rect x="50.00" y="104" width="128.06" height="20" fill="#7DFFB3"/>
+    <rect x="178.06" y="104" width="105.77" height="20" fill="#F7DF1E"/>
+    <rect x="283.83" y="104" width="101.86" height="20" fill="#3178C6"/>
+    <rect x="385.70" y="104" width="68.10" height="20" fill="#7DFFB3"/>
+    <rect x="453.79" y="104" width="49.60" height="20" fill="#E34F26"/>
+    <rect x="503.40" y="104" width="46.60" height="20" fill="#DEA584"/>
   </g>
   <circle cx="57" cy="166" r="7" fill="#7DFFB3"/>
   <text x="74" y="172" fill="#FFFFFF" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Arial, sans-serif" font-size="18" font-weight="600">C#</text>
