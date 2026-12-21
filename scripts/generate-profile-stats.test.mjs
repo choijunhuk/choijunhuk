@@ -88,3 +88,15 @@ test("rendered cards contain readable labels and escape dynamic text", () => {
   assert.match(languageCard, /많이 쓰는 언어/);
   assert.match(languageCard, /Rust &amp; C/);
 });
+
+import { overview } from "./generate-profile-stats.mjs";
+import { test as overviewTest } from "node:test";
+import check from "node:assert/strict";
+overviewTest("public totals include forks, language counts exclude forks and private repos", () => {
+  const card = overview([{language:"A&B"},{fork:true,language:"Forked"},{private:true,language:"Hidden"},{}],new Date("2026-12-20T16:00:00Z"));
+  check.match(card,/2026\.12\.21/);
+  check.match(card,/원본 저장소 2개 · 포크 1개/);
+  check.match(card,/A&amp;B/);
+  check.doesNotMatch(card,/Forked|Hidden/);
+  check.doesNotMatch(overview([]),/NaN/);
+});

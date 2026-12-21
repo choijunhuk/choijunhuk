@@ -192,24 +192,35 @@ async function fetchRepositories(username) {
   return repositories;
 }
 
-async function generate() {
-  const user = await fetchJson(`/users/${encodeURIComponent(USERNAME)}`);
-  const repositories = await fetchRepositories(USERNAME);
-  const authoredRepositories = repositories.filter((repository) => !repository.fork);
-  const languageMaps = [];
-
-  for (const repository of authoredRepositories) {
-    languageMaps.push(await fetchJson(`/repos/${encodeURIComponent(USERNAME)}/${encodeURIComponent(repository.name)}/languages`));
+export function overview(repositories, now = new Date()) {
+  const repos = repositories.filter(r => !r.private);
+  const original = repos.filter(r => !r.fork);
+  const counts = new Map();
+  for (const {language} of original) {
+    if (language) counts.set(language, (counts.get(language) || 0) + 1);
   }
-
-  await mkdir(OUTPUT_DIRECTORY, { recursive: true });
-  await Promise.all([
-    writeFile(new URL("github-stats.svg", OUTPUT_DIRECTORY), renderStatsCard(summarizeStats(user, repositories))),
-    writeFile(new URL("top-langs.svg", OUTPUT_DIRECTORY), renderLanguageCard(summarizeLanguages(languageMaps))),
-  ]);
-  console.log(`Generated profile cards in ${fileURLToPath(OUTPUT_DIRECTORY)}`);
+  const top = [...counts].sort(([a,x],[b,y]) => y-x || a.localeCompare(b)).slice(0,4);
+  const date = new Intl.DateTimeFormat("sv-SE", {timeZone:"Asia/Seoul"}).format(now).replaceAll("-", ".");
+  const text = (x,y,size,value,color="#eef5ff",weight=500,mono=false) =>
+    `<text ${mono ? 'font-family="Consolas,monospace" ' : ""}x="${x}" y="${y}" font-size="${size}" fill="${color}" font-weight="${weight}">${escapeXml(String(value))}</text>`;
+  const muted = "#94b6da", ice = "#83dfff";
+  return [
+    '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="168" viewBox="0 0 800 168">',
+    '<rect width="100%" height="100%" rx="16" fill="#101b2d"/><g font-family="Segoe UI, Arial, sans-serif">',
+    text(24,33,15,"PUBLIC REPOS  /  "+date,muted,500,true),
+    text(24,100,58,repos.length,ice,700),
+    text(26,138,16,`원본 저장소 ${original.length}개 · 포크 ${repos.length-original.length}개`,muted),
+    text(322,32,15,"주요 언어별 저장소 수  /  포크 제외",muted),
+    ...top.map(([name,num],i) =>
+      text(322,62+i*26,Math.min(16,180/name.length),name) +
+      `<rect x="448" y="${51+i*26}" width="${260*num/top[0][1]}" height="10" rx="5" fill="#72bcff"/>` +
+      text(738,62+i*26,16,num,ice,500,true)),
+    "</g></svg>\n"
+  ].join("");
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  await generate();
+  const repositories = await fetchRepositories(USERNAME);
+  await mkdir(OUTPUT_DIRECTORY, { recursive: true });
+  await writeFile(new URL("overview.svg", OUTPUT_DIRECTORY), overview(repositories));
 }

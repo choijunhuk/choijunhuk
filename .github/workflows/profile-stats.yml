@@ -32,8 +32,7 @@ jobs:
 
       - name: Generate repository-owned cards
         env:
-          GITHUB_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN || github.token }}
-          INCLUDE_PRIVATE: ${{ secrets.PROFILE_STATS_TOKEN != '' }}
+          GITHUB_TOKEN: ${{ github.token }}
           PROFILE_USERNAME: ${{ github.repository_owner }}
         run: node scripts/generate-profile-stats.mjs
 
@@ -41,19 +40,12 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/github-stats.svg assets/top-langs.svg
+          git add assets/overview.svg
 
           if git diff --cached --quiet; then
             echo "Profile statistics are already current."
             exit 0
           fi
 
-          git commit \
-            -m "Keep profile evidence current without runtime cards" \
-            -m "Refresh repository-owned GitHub statistics from the account API." \
-            -m "Constraint: Core profile images must not depend on request-time public card services" \
-            -m "Confidence: high" \
-            -m "Scope-risk: narrow" \
-            -m "Tested: node --test scripts/generate-profile-stats.test.mjs" \
-            -m "Not-tested: Private repository activity unless PROFILE_STATS_TOKEN is configured"
+          git commit -m "Refresh public repository overview"
           git push
