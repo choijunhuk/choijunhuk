@@ -1,6 +1,6 @@
 <img width="100%" alt="최준혁 · I build systems, tools and games." src="assets/profile-header.svg">
 
-광운대학교 컴퓨터공학과 26학번 · [COM's](https://coms.kw.ac.kr) 회장 (2026년 2학기)
+광운대학교 컴퓨터정보공학부 26학번 · [COM's](https://coms.kw.ac.kr) 회장 (2026년 2학기)
 
 Rust로 에뮬레이터와 시스템 도구를 만들고, TypeScript로 네트워크 시뮬레이터와 게임을 개발합니다.
 
